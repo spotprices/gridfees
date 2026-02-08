@@ -1,5 +1,4 @@
 {
-  "$schema": "gridfees-schema",
   "description": "Austrian grid fees (Systemnutzungsentgelte) according to SNE-V (Systemnutzungsentgelte-Verordnung). Contains all amendments (Novellen) from 2015 to 2026.",
   "source": "E-Control Austria, SNE-V amendments published in the Austrian Federal Law Gazette (Bundesgesetzblatt)",
   "tariff_periods": {

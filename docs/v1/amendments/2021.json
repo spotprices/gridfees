@@ -1,0 +1,1915 @@
+{
+  "title": "SNE-V 2018 Novelle 2021",
+  "unit_info": "all values in cent/kW (Leistungspreis) or cent/kWh (Arbeitspreis)",
+  "netzebene_1": [
+    {
+      "region": "Österreichischer Bereich",
+      "netznutzungsentgelt": {
+        "nettokomponente": {
+          "leistungspreis_cent_per_kw": 930,
+          "arbeitspreis_cent_per_kwh": 0.215
+        },
+        "bruttokomponente_cent_per_kwh": 0.33
+      },
+      "netzverlustentgelt_cent_per_kwh": 0.06
+    },
+    {
+      "region": "Bereich Tirol",
+      "netznutzungsentgelt": {
+        "nettokomponente": {
+          "leistungspreis_cent_per_kw": 2068,
+          "arbeitspreis_cent_per_kwh": 0.308
+        },
+        "bruttokomponente_cent_per_kwh": 0.301
+      },
+      "netzverlustentgelt_cent_per_kwh": 0.06
+    },
+    {
+      "region": "Bereich Vorarlberg",
+      "netznutzungsentgelt": {
+        "nettokomponente": {
+          "leistungspreis_cent_per_kw": 312,
+          "arbeitspreis_cent_per_kwh": 0.032
+        },
+        "bruttokomponente_cent_per_kwh": 0.092
+      },
+      "netzverlustentgelt_cent_per_kwh": 0.028
+    }
+  ],
+  "netzebene_2": [
+    {
+      "region": "Österreichischer Bereich",
+      "netznutzungsentgelt": {
+        "nettokomponente": {
+          "leistungspreis_cent_per_kw": 1030,
+          "arbeitspreis_cent_per_kwh": 0.32
+        }
+      },
+      "netzverlustentgelt_cent_per_kwh": 0.1
+    },
+    {
+      "region": "Bereich Tirol",
+      "netznutzungsentgelt": {
+        "note": "sind in den Tarifen der Ebene 3 enthalten"
+      },
+      "netzverlustentgelt_cent_per_kwh": null
+    },
+    {
+      "region": "Bereich Vorarlberg",
+      "netznutzungsentgelt": {
+        "note": "sind in den Tarifen der Ebene 3 enthalten"
+      },
+      "netzverlustentgelt_cent_per_kwh": null
+    }
+  ],
+  "netzebene_3": [
+    {
+      "region": "Burgenland",
+      "netznutzungsentgelt": {
+        "leistungspreis_cent_per_kw": 2256,
+        "arbeitspreis_cent_per_kwh": {
+          "SHT": 0.49,
+          "SNT": 0.44,
+          "WHT": 0.49,
+          "WNT": 0.44
+        }
+      },
+      "netzverlustentgelt_cent_per_kwh": {
+        "SHT": 0.041,
+        "SNT": 0.041,
+        "WHT": 0.041,
+        "WNT": 0.041
+      }
+    },
+    {
+      "region": "Kärnten",
+      "netznutzungsentgelt": {
+        "leistungspreis_cent_per_kw": 4308,
+        "arbeitspreis_cent_per_kwh": {
+          "SHT": 0.7,
+          "SNT": 0.7,
+          "WHT": 0.7,
+          "WNT": 0.7
+        }
+      },
+      "netzverlustentgelt_cent_per_kwh": {
+        "SHT": 0.07,
+        "SNT": 0.07,
+        "WHT": 0.07,
+        "WNT": 0.07
+      }
+    },
+    {
+      "region": "Niederösterreich",
+      "netznutzungsentgelt": {
+        "leistungspreis_cent_per_kw": 2748,
+        "arbeitspreis_cent_per_kwh": {
+          "SHT": 0.4,
+          "SNT": 0.4,
+          "WHT": 0.4,
+          "WNT": 0.4
+        }
+      },
+      "netzverlustentgelt_cent_per_kwh": {
+        "SHT": 0.112,
+        "SNT": 0.112,
+        "WHT": 0.112,
+        "WNT": 0.112
+      }
+    },
+    {
+      "region": "Oberösterreich",
+      "netznutzungsentgelt": {
+        "leistungspreis_cent_per_kw": 1800,
+        "arbeitspreis_cent_per_kwh": {
+          "SHT": 0.49,
+          "SNT": 0.48,
+          "WHT": 0.54,
+          "WNT": 0.48
+        }
+      },
+      "netzverlustentgelt_cent_per_kwh": {
+        "SHT": 0.048,
+        "SNT": 0.048,
+        "WHT": 0.048,
+        "WNT": 0.048
+      }
+    },
+    {
+      "region": "Salzburg",
+      "netznutzungsentgelt": {
+        "leistungspreis_cent_per_kw": 2736,
+        "arbeitspreis_cent_per_kwh": {
+          "SHT": 0.42,
+          "SNT": 0.32,
+          "WHT": 0.42,
+          "WNT": 0.32
+        }
+      },
+      "netzverlustentgelt_cent_per_kwh": {
+        "SHT": 0.111,
+        "SNT": 0.111,
+        "WHT": 0.111,
+        "WNT": 0.111
+      }
+    },
+    {
+      "region": "Steiermark",
+      "netznutzungsentgelt": {
+        "leistungspreis_cent_per_kw": 2544,
+        "arbeitspreis_cent_per_kwh": {
+          "SHT": 0.46,
+          "SNT": 0.46,
+          "WHT": 0.46,
+          "WNT": 0.46
+        }
+      },
+      "netzverlustentgelt_cent_per_kwh": {
+        "SHT": 0.071,
+        "SNT": 0.071,
+        "WHT": 0.071,
+        "WNT": 0.071
+      }
+    },
+    {
+      "region": "Tirol",
+      "netznutzungsentgelt": {
+        "leistungspreis_cent_per_kw": 2652,
+        "arbeitspreis_cent_per_kwh": {
+          "SHT": 0.42,
+          "SNT": 0.3,
+          "WHT": 0.42,
+          "WNT": 0.3
+        }
+      },
+      "netzverlustentgelt_cent_per_kwh": {
+        "SHT": 0.073,
+        "SNT": 0.073,
+        "WHT": 0.073,
+        "WNT": 0.073
+      }
+    },
+    {
+      "region": "Vorarlberg",
+      "netznutzungsentgelt": {
+        "leistungspreis_cent_per_kw": 1152,
+        "arbeitspreis_cent_per_kwh": {
+          "SHT": 0.36,
+          "SNT": 0.27,
+          "WHT": 0.38,
+          "WNT": 0.28
+        }
+      },
+      "netzverlustentgelt_cent_per_kwh": {
+        "SHT": 0.077,
+        "SNT": 0.077,
+        "WHT": 0.077,
+        "WNT": 0.077
+      }
+    },
+    {
+      "region": "Wien",
+      "netznutzungsentgelt": {
+        "leistungspreis_cent_per_kw": 3300,
+        "arbeitspreis_cent_per_kwh": {
+          "SHT": 0.42,
+          "SNT": 0.42,
+          "WHT": 0.42,
+          "WNT": 0.42
+        }
+      },
+      "netzverlustentgelt_cent_per_kwh": {
+        "SHT": 0.047,
+        "SNT": 0.047,
+        "WHT": 0.047,
+        "WNT": 0.047
+      }
+    }
+  ],
+  "netzebene_4": [
+    {
+      "region": "Burgenland",
+      "netznutzungsentgelt": {
+        "leistungspreis_cent_per_kw": 3408,
+        "arbeitspreis_cent_per_kwh": {
+          "SHT": 0.85,
+          "SNT": 0.79,
+          "WHT": 0.85,
+          "WNT": 0.79
+        }
+      },
+      "netzverlustentgelt_cent_per_kwh": {
+        "SHT": 0.058,
+        "SNT": 0.058,
+        "WHT": 0.058,
+        "WNT": 0.058
+      }
+    },
+    {
+      "region": "Kärnten",
+      "netznutzungsentgelt": {
+        "leistungspreis_cent_per_kw": 5076,
+        "arbeitspreis_cent_per_kwh": {
+          "SHT": 0.76,
+          "SNT": 0.76,
+          "WHT": 0.76,
+          "WNT": 0.76
+        }
+      },
+      "netzverlustentgelt_cent_per_kwh": {
+        "SHT": 0.081,
+        "SNT": 0.081,
+        "WHT": 0.081,
+        "WNT": 0.081
+      }
+    },
+    {
+      "region": "Klagenfurt",
+      "netznutzungsentgelt": {
+        "leistungspreis_cent_per_kw": 3480,
+        "arbeitspreis_cent_per_kwh": {
+          "SHT": 0.98,
+          "SNT": 0.98,
+          "WHT": 0.98,
+          "WNT": 0.98
+        }
+      },
+      "netzverlustentgelt_cent_per_kwh": {
+        "SHT": 0.074,
+        "SNT": 0.074,
+        "WHT": 0.074,
+        "WNT": 0.074
+      }
+    },
+    {
+      "region": "Niederösterreich",
+      "netznutzungsentgelt": {
+        "leistungspreis_cent_per_kw": 3492,
+        "arbeitspreis_cent_per_kwh": {
+          "SHT": 0.63,
+          "SNT": 0.63,
+          "WHT": 0.63,
+          "WNT": 0.63
+        }
+      },
+      "netzverlustentgelt_cent_per_kwh": {
+        "SHT": 0.114,
+        "SNT": 0.114,
+        "WHT": 0.114,
+        "WNT": 0.114
+      }
+    },
+    {
+      "region": "Oberösterreich",
+      "netznutzungsentgelt": {
+        "leistungspreis_cent_per_kw": 2676,
+        "arbeitspreis_cent_per_kwh": {
+          "SHT": 0.74,
+          "SNT": 0.66,
+          "WHT": 0.77,
+          "WNT": 0.69
+        }
+      },
+      "netzverlustentgelt_cent_per_kwh": {
+        "SHT": 0.064,
+        "SNT": 0.064,
+        "WHT": 0.064,
+        "WNT": 0.064
+      }
+    },
+    {
+      "region": "Linz",
+      "netznutzungsentgelt": {
+        "leistungspreis_cent_per_kw": 3300,
+        "arbeitspreis_cent_per_kwh": {
+          "SHT": 0.9,
+          "SNT": 0.75,
+          "WHT": 0.9,
+          "WNT": 0.75
+        }
+      },
+      "netzverlustentgelt_cent_per_kwh": {
+        "SHT": 0.055,
+        "SNT": 0.055,
+        "WHT": 0.055,
+        "WNT": 0.055
+      }
+    },
+    {
+      "region": "Salzburg",
+      "netznutzungsentgelt": {
+        "leistungspreis_cent_per_kw": 3336,
+        "arbeitspreis_cent_per_kwh": {
+          "SHT": 0.76,
+          "SNT": 0.6,
+          "WHT": 0.76,
+          "WNT": 0.6
+        }
+      },
+      "netzverlustentgelt_cent_per_kwh": {
+        "SHT": 0.112,
+        "SNT": 0.112,
+        "WHT": 0.112,
+        "WNT": 0.112
+      }
+    },
+    {
+      "region": "Steiermark",
+      "netznutzungsentgelt": {
+        "leistungspreis_cent_per_kw": 3216,
+        "arbeitspreis_cent_per_kwh": {
+          "SHT": 0.89,
+          "SNT": 0.89,
+          "WHT": 0.89,
+          "WNT": 0.89
+        }
+      },
+      "netzverlustentgelt_cent_per_kwh": {
+        "SHT": 0.078,
+        "SNT": 0.078,
+        "WHT": 0.078,
+        "WNT": 0.078
+      }
+    },
+    {
+      "region": "Tirol",
+      "netznutzungsentgelt": {
+        "leistungspreis_cent_per_kw": 3540,
+        "arbeitspreis_cent_per_kwh": {
+          "SHT": 0.6,
+          "SNT": 0.39,
+          "WHT": 0.6,
+          "WNT": 0.39
+        }
+      },
+      "netzverlustentgelt_cent_per_kwh": {
+        "SHT": 0.118,
+        "SNT": 0.118,
+        "WHT": 0.118,
+        "WNT": 0.118
+      }
+    },
+    {
+      "region": "Innsbruck",
+      "netznutzungsentgelt": {
+        "leistungspreis_cent_per_kw": 2640,
+        "arbeitspreis_cent_per_kwh": {
+          "SHT": 1.15,
+          "SNT": 0.85,
+          "WHT": 1.15,
+          "WNT": 0.85
+        }
+      },
+      "netzverlustentgelt_cent_per_kwh": {
+        "SHT": 0.07,
+        "SNT": 0.07,
+        "WHT": 0.07,
+        "WNT": 0.07
+      }
+    },
+    {
+      "region": "Vorarlberg",
+      "netznutzungsentgelt": {
+        "leistungspreis_cent_per_kw": 1464,
+        "arbeitspreis_cent_per_kwh": {
+          "SHT": 0.53,
+          "SNT": 0.43,
+          "WHT": 0.56,
+          "WNT": 0.45
+        }
+      },
+      "netzverlustentgelt_cent_per_kwh": {
+        "SHT": 0.09,
+        "SNT": 0.09,
+        "WHT": 0.09,
+        "WNT": 0.09
+      }
+    },
+    {
+      "region": "Wien",
+      "netznutzungsentgelt": {
+        "leistungspreis_cent_per_kw": 3768,
+        "arbeitspreis_cent_per_kwh": {
+          "SHT": 0.62,
+          "SNT": 0.62,
+          "WHT": 0.62,
+          "WNT": 0.62
+        }
+      },
+      "netzverlustentgelt_cent_per_kwh": {
+        "SHT": 0.061,
+        "SNT": 0.061,
+        "WHT": 0.061,
+        "WNT": 0.061
+      }
+    }
+  ],
+  "netzebene_5": [
+    {
+      "region": "Burgenland",
+      "netznutzungsentgelt": {
+        "leistungspreis_cent_per_kw": 4752,
+        "arbeitspreis_cent_per_kwh": {
+          "SHT": 1.5,
+          "SNT": 1.45,
+          "WHT": 1.5,
+          "WNT": 1.45
+        }
+      },
+      "netzverlustentgelt_cent_per_kwh": {
+        "SHT": 0.075,
+        "SNT": 0.075,
+        "WHT": 0.075,
+        "WNT": 0.075
+      }
+    },
+    {
+      "region": "Burgenland unterbrechbar",
+      "netznutzungsentgelt": {
+        "leistungspreis_cent_per_kw": 0,
+        "arbeitspreis_cent_per_kwh": {
+          "SHT": 1.4,
+          "SNT": 1.4,
+          "WHT": 1.4,
+          "WNT": 1.4
+        }
+      },
+      "netzverlustentgelt_cent_per_kwh": {
+        "SHT": 0.075,
+        "SNT": 0.075,
+        "WHT": 0.075,
+        "WNT": 0.075
+      }
+    },
+    {
+      "region": "Kärnten",
+      "netznutzungsentgelt": {
+        "leistungspreis_cent_per_kw": 5520,
+        "arbeitspreis_cent_per_kwh": {
+          "SHT": 1.55,
+          "SNT": 1.18,
+          "WHT": 1.8,
+          "WNT": 1.18
+        }
+      },
+      "netzverlustentgelt_cent_per_kwh": {
+        "SHT": 0.135,
+        "SNT": 0.135,
+        "WHT": 0.135,
+        "WNT": 0.135
+      }
+    },
+    {
+      "region": "Klagenfurt",
+      "netznutzungsentgelt": {
+        "leistungspreis_cent_per_kw": 5100,
+        "arbeitspreis_cent_per_kwh": {
+          "SHT": 1.28,
+          "SNT": 1.03,
+          "WHT": 1.42,
+          "WNT": 1.03
+        }
+      },
+      "netzverlustentgelt_cent_per_kwh": {
+        "SHT": 0.116,
+        "SNT": 0.116,
+        "WHT": 0.116,
+        "WNT": 0.116
+      }
+    },
+    {
+      "region": "Niederösterreich",
+      "netznutzungsentgelt": {
+        "leistungspreis_cent_per_kw": 4248,
+        "arbeitspreis_cent_per_kwh": {
+          "SHT": 0.87,
+          "SNT": 0.87,
+          "WHT": 0.87,
+          "WNT": 0.87
+        }
+      },
+      "netzverlustentgelt_cent_per_kwh": {
+        "SHT": 0.125,
+        "SNT": 0.125,
+        "WHT": 0.125,
+        "WNT": 0.125
+      }
+    },
+    {
+      "region": "Niederösterreich unterbrechbar",
+      "netznutzungsentgelt": {
+        "leistungspreis_cent_per_kw": 0,
+        "arbeitspreis_cent_per_kwh": {
+          "SHT": 0.87,
+          "SNT": 0.87,
+          "WHT": 0.87,
+          "WNT": 0.87
+        }
+      },
+      "netzverlustentgelt_cent_per_kwh": {
+        "SHT": 0.125,
+        "SNT": 0.125,
+        "WHT": 0.125,
+        "WNT": 0.125
+      }
+    },
+    {
+      "region": "Oberösterreich",
+      "netznutzungsentgelt": {
+        "leistungspreis_cent_per_kw": 4224,
+        "arbeitspreis_cent_per_kwh": {
+          "SHT": 0.98,
+          "SNT": 0.79,
+          "WHT": 1.1,
+          "WNT": 0.88
+        }
+      },
+      "netzverlustentgelt_cent_per_kwh": {
+        "SHT": 0.096,
+        "SNT": 0.096,
+        "WHT": 0.096,
+        "WNT": 0.096
+      }
+    },
+    {
+      "region": "Linz",
+      "netznutzungsentgelt": {
+        "leistungspreis_cent_per_kw": 3960,
+        "arbeitspreis_cent_per_kwh": {
+          "SHT": 1.43,
+          "SNT": 0.95,
+          "WHT": 1.43,
+          "WNT": 0.95
+        }
+      },
+      "netzverlustentgelt_cent_per_kwh": {
+        "SHT": 0.078,
+        "SNT": 0.078,
+        "WHT": 0.078,
+        "WNT": 0.078
+      }
+    },
+    {
+      "region": "Salzburg",
+      "netznutzungsentgelt": {
+        "leistungspreis_cent_per_kw": 3828,
+        "arbeitspreis_cent_per_kwh": {
+          "SHT": 1.06,
+          "SNT": 0.87,
+          "WHT": 1.06,
+          "WNT": 0.87
+        }
+      },
+      "netzverlustentgelt_cent_per_kwh": {
+        "SHT": 0.115,
+        "SNT": 0.115,
+        "WHT": 0.115,
+        "WNT": 0.115
+      }
+    },
+    {
+      "region": "Steiermark",
+      "netznutzungsentgelt": {
+        "leistungspreis_cent_per_kw": 4092,
+        "arbeitspreis_cent_per_kwh": {
+          "SHT": 1.33,
+          "SNT": 1.33,
+          "WHT": 1.33,
+          "WNT": 1.33
+        }
+      },
+      "netzverlustentgelt_cent_per_kwh": {
+        "SHT": 0.084,
+        "SNT": 0.084,
+        "WHT": 0.084,
+        "WNT": 0.084
+      }
+    },
+    {
+      "region": "Graz",
+      "netznutzungsentgelt": {
+        "leistungspreis_cent_per_kw": 3204,
+        "arbeitspreis_cent_per_kwh": {
+          "SHT": 1.04,
+          "SNT": 1.04,
+          "WHT": 1.04,
+          "WNT": 1.04
+        }
+      },
+      "netzverlustentgelt_cent_per_kwh": {
+        "SHT": 0.13,
+        "SNT": 0.13,
+        "WHT": 0.13,
+        "WNT": 0.13
+      }
+    },
+    {
+      "region": "Tirol",
+      "netznutzungsentgelt": {
+        "leistungspreis_cent_per_kw": 4212,
+        "arbeitspreis_cent_per_kwh": {
+          "SHT": 1.14,
+          "SNT": 0.83,
+          "WHT": 1.14,
+          "WNT": 0.83
+        }
+      },
+      "netzverlustentgelt_cent_per_kwh": {
+        "SHT": 0.14,
+        "SNT": 0.14,
+        "WHT": 0.14,
+        "WNT": 0.14
+      }
+    },
+    {
+      "region": "Innsbruck",
+      "netznutzungsentgelt": {
+        "leistungspreis_cent_per_kw": 3228,
+        "arbeitspreis_cent_per_kwh": {
+          "SHT": 1.7,
+          "SNT": 1.28,
+          "WHT": 1.7,
+          "WNT": 1.28
+        }
+      },
+      "netzverlustentgelt_cent_per_kwh": {
+        "SHT": 0.114,
+        "SNT": 0.114,
+        "WHT": 0.114,
+        "WNT": 0.114
+      }
+    },
+    {
+      "region": "Vorarlberg",
+      "netznutzungsentgelt": {
+        "leistungspreis_cent_per_kw": 2028,
+        "arbeitspreis_cent_per_kwh": {
+          "SHT": 0.86,
+          "SNT": 0.66,
+          "WHT": 0.89,
+          "WNT": 0.69
+        }
+      },
+      "netzverlustentgelt_cent_per_kwh": {
+        "SHT": 0.101,
+        "SNT": 0.101,
+        "WHT": 0.101,
+        "WNT": 0.101
+      }
+    },
+    {
+      "region": "Wien",
+      "netznutzungsentgelt": {
+        "leistungspreis_cent_per_kw": 4500,
+        "arbeitspreis_cent_per_kwh": {
+          "SHT": 1.07,
+          "SNT": 1.07,
+          "WHT": 1.07,
+          "WNT": 1.07
+        }
+      },
+      "netzverlustentgelt_cent_per_kwh": {
+        "SHT": 0.078,
+        "SNT": 0.078,
+        "WHT": 0.078,
+        "WNT": 0.078
+      }
+    },
+    {
+      "region": "Kleinwalsertal",
+      "netznutzungsentgelt": {
+        "leistungspreis_cent_per_kw": 3816,
+        "arbeitspreis_cent_per_kwh": {
+          "SHT": 4.12,
+          "SNT": 4.12,
+          "WHT": 4.12,
+          "WNT": 4.12
+        }
+      },
+      "netzverlustentgelt_cent_per_kwh": {
+        "SHT": 0.087,
+        "SNT": 0.087,
+        "WHT": 0.087,
+        "WNT": 0.087
+      }
+    }
+  ],
+  "netzebene_6": [
+    {
+      "region": "Burgenland",
+      "netznutzungsentgelt": {
+        "leistungspreis_cent_per_kw": 4872,
+        "arbeitspreis_cent_per_kwh": {
+          "SHT": 2.25,
+          "SNT": 2.14,
+          "WHT": 2.25,
+          "WNT": 2.14
+        }
+      },
+      "netzverlustentgelt_cent_per_kwh": {
+        "SHT": 0.117,
+        "SNT": 0.117,
+        "WHT": 0.117,
+        "WNT": 0.117
+      }
+    },
+    {
+      "region": "Burgenland unterbrechbar",
+      "netznutzungsentgelt": {
+        "leistungspreis_cent_per_kw": 0,
+        "arbeitspreis_cent_per_kwh": {
+          "SHT": 2.34,
+          "SNT": 2.34,
+          "WHT": 2.34,
+          "WNT": 2.34
+        }
+      },
+      "netzverlustentgelt_cent_per_kwh": {
+        "SHT": 0.117,
+        "SNT": 0.117,
+        "WHT": 0.117,
+        "WNT": 0.117
+      }
+    },
+    {
+      "region": "Kärnten",
+      "netznutzungsentgelt": {
+        "leistungspreis_cent_per_kw": 5688,
+        "arbeitspreis_cent_per_kwh": {
+          "SHT": 1.68,
+          "SNT": 1.09,
+          "WHT": 2.18,
+          "WNT": 1.27
+        }
+      },
+      "netzverlustentgelt_cent_per_kwh": {
+        "SHT": 0.212,
+        "SNT": 0.212,
+        "WHT": 0.212,
+        "WNT": 0.212
+      }
+    },
+    {
+      "region": "Klagenfurt",
+      "netznutzungsentgelt": {
+        "leistungspreis_cent_per_kw": 5124,
+        "arbeitspreis_cent_per_kwh": {
+          "SHT": 2.02,
+          "SNT": 1.67,
+          "WHT": 2.02,
+          "WNT": 1.67
+        }
+      },
+      "netzverlustentgelt_cent_per_kwh": {
+        "SHT": 0.189,
+        "SNT": 0.189,
+        "WHT": 0.189,
+        "WNT": 0.189
+      }
+    },
+    {
+      "region": "Niederösterreich",
+      "netznutzungsentgelt": {
+        "leistungspreis_cent_per_kw": 4344,
+        "arbeitspreis_cent_per_kwh": {
+          "SHT": 1.49,
+          "SNT": 1.49,
+          "WHT": 1.49,
+          "WNT": 1.49
+        }
+      },
+      "netzverlustentgelt_cent_per_kwh": {
+        "SHT": 0.179,
+        "SNT": 0.179,
+        "WHT": 0.179,
+        "WNT": 0.179
+      }
+    },
+    {
+      "region": "Niederösterreich unterbrechbar",
+      "netznutzungsentgelt": {
+        "leistungspreis_cent_per_kw": 0,
+        "arbeitspreis_cent_per_kwh": {
+          "SHT": 1.49,
+          "SNT": 1.49,
+          "WHT": 1.49,
+          "WNT": 1.49
+        }
+      },
+      "netzverlustentgelt_cent_per_kwh": {
+        "SHT": 0.179,
+        "SNT": 0.179,
+        "WHT": 0.179,
+        "WNT": 0.179
+      }
+    },
+    {
+      "region": "Oberösterreich",
+      "netznutzungsentgelt": {
+        "leistungspreis_cent_per_kw": 4764,
+        "arbeitspreis_cent_per_kwh": {
+          "SHT": 1.55,
+          "SNT": 1.51,
+          "WHT": 1.55,
+          "WNT": 1.51
+        }
+      },
+      "netzverlustentgelt_cent_per_kwh": {
+        "SHT": 0.195,
+        "SNT": 0.195,
+        "WHT": 0.195,
+        "WNT": 0.195
+      }
+    },
+    {
+      "region": "Linz",
+      "netznutzungsentgelt": {
+        "leistungspreis_cent_per_kw": 4080,
+        "arbeitspreis_cent_per_kwh": {
+          "SHT": 1.9,
+          "SNT": 1.05,
+          "WHT": 1.9,
+          "WNT": 1.05
+        }
+      },
+      "netzverlustentgelt_cent_per_kwh": {
+        "SHT": 0.132,
+        "SNT": 0.132,
+        "WHT": 0.132,
+        "WNT": 0.132
+      }
+    },
+    {
+      "region": "Salzburg",
+      "netznutzungsentgelt": {
+        "leistungspreis_cent_per_kw": 4032,
+        "arbeitspreis_cent_per_kwh": {
+          "SHT": 1.79,
+          "SNT": 1.5,
+          "WHT": 1.79,
+          "WNT": 1.5
+        }
+      },
+      "netzverlustentgelt_cent_per_kwh": {
+        "SHT": 0.156,
+        "SNT": 0.156,
+        "WHT": 0.156,
+        "WNT": 0.156
+      }
+    },
+    {
+      "region": "Steiermark",
+      "netznutzungsentgelt": {
+        "leistungspreis_cent_per_kw": 4188,
+        "arbeitspreis_cent_per_kwh": {
+          "SHT": 2.31,
+          "SNT": 1.48,
+          "WHT": 2.31,
+          "WNT": 1.48
+        }
+      },
+      "netzverlustentgelt_cent_per_kwh": {
+        "SHT": 0.165,
+        "SNT": 0.165,
+        "WHT": 0.165,
+        "WNT": 0.165
+      }
+    },
+    {
+      "region": "Steiermark unterbrechbar",
+      "netznutzungsentgelt": {
+        "leistungspreis_cent_per_kw": 0,
+        "arbeitspreis_cent_per_kwh": {
+          "SHT": 2.11,
+          "SNT": 1.42,
+          "WHT": 2.11,
+          "WNT": 1.42
+        }
+      },
+      "netzverlustentgelt_cent_per_kwh": {
+        "SHT": 0.165,
+        "SNT": 0.165,
+        "WHT": 0.165,
+        "WNT": 0.165
+      }
+    },
+    {
+      "region": "Graz",
+      "netznutzungsentgelt": {
+        "leistungspreis_cent_per_kw": 3240,
+        "arbeitspreis_cent_per_kwh": {
+          "SHT": 2.1,
+          "SNT": 1.27,
+          "WHT": 2.1,
+          "WNT": 1.27
+        }
+      },
+      "netzverlustentgelt_cent_per_kwh": {
+        "SHT": 0.169,
+        "SNT": 0.169,
+        "WHT": 0.169,
+        "WNT": 0.169
+      }
+    },
+    {
+      "region": "Tirol",
+      "netznutzungsentgelt": {
+        "leistungspreis_cent_per_kw": 4260,
+        "arbeitspreis_cent_per_kwh": {
+          "SHT": 1.89,
+          "SNT": 1.36,
+          "WHT": 1.89,
+          "WNT": 1.36
+        }
+      },
+      "netzverlustentgelt_cent_per_kwh": {
+        "SHT": 0.233,
+        "SNT": 0.233,
+        "WHT": 0.233,
+        "WNT": 0.233
+      }
+    },
+    {
+      "region": "Innsbruck",
+      "netznutzungsentgelt": {
+        "leistungspreis_cent_per_kw": 4104,
+        "arbeitspreis_cent_per_kwh": {
+          "SHT": 2.19,
+          "SNT": 1.68,
+          "WHT": 2.19,
+          "WNT": 1.68
+        }
+      },
+      "netzverlustentgelt_cent_per_kwh": {
+        "SHT": 0.187,
+        "SNT": 0.187,
+        "WHT": 0.187,
+        "WNT": 0.187
+      }
+    },
+    {
+      "region": "Vorarlberg",
+      "netznutzungsentgelt": {
+        "leistungspreis_cent_per_kw": 3276,
+        "arbeitspreis_cent_per_kwh": {
+          "SHT": 1.44,
+          "SNT": 1.06,
+          "WHT": 1.47,
+          "WNT": 1.1
+        }
+      },
+      "netzverlustentgelt_cent_per_kwh": {
+        "SHT": 0.133,
+        "SNT": 0.133,
+        "WHT": 0.133,
+        "WNT": 0.133
+      }
+    },
+    {
+      "region": "Wien",
+      "netznutzungsentgelt": {
+        "leistungspreis_cent_per_kw": 4596,
+        "arbeitspreis_cent_per_kwh": {
+          "SHT": 1.48,
+          "SNT": 1.48,
+          "WHT": 1.48,
+          "WNT": 1.48
+        }
+      },
+      "netzverlustentgelt_cent_per_kwh": {
+        "SHT": 0.186,
+        "SNT": 0.186,
+        "WHT": 0.186,
+        "WNT": 0.186
+      }
+    },
+    {
+      "region": "Kleinwalsertal",
+      "netznutzungsentgelt": {
+        "leistungspreis_cent_per_kw": 7548,
+        "arbeitspreis_cent_per_kwh": {
+          "SHT": 4.71,
+          "SNT": 4.71,
+          "WHT": 4.71,
+          "WNT": 4.71
+        }
+      },
+      "netzverlustentgelt_cent_per_kwh": {
+        "SHT": 0.196,
+        "SNT": 0.196,
+        "WHT": 0.196,
+        "WNT": 0.196
+      }
+    },
+    {
+      "region": "Kleinwalsertal unterbrechbar",
+      "netznutzungsentgelt": {
+        "leistungspreis_cent_per_kw": 0,
+        "arbeitspreis_cent_per_kwh": {
+          "SHT": 3.6,
+          "SNT": 3.6,
+          "WHT": 3.6,
+          "WNT": 3.6
+        }
+      },
+      "netzverlustentgelt_cent_per_kwh": {
+        "SHT": 0.196,
+        "SNT": 0.196,
+        "WHT": 0.196,
+        "WNT": 0.196
+      }
+    }
+  ],
+  "netzebene_7_gemessen": [
+    {
+      "region": "Burgenland",
+      "netznutzungsentgelt": {
+        "leistungspreis_cent_per_kw": 4536,
+        "arbeitspreis_cent_per_kwh": {
+          "SHT": 3.46,
+          "SNT": 3.46,
+          "WHT": 3.46,
+          "WNT": 3.46
+        }
+      },
+      "netzverlustentgelt_cent_per_kwh": {
+        "SHT": 0.223,
+        "SNT": 0.223,
+        "WHT": 0.223,
+        "WNT": 0.223
+      }
+    },
+    {
+      "region": "Kärnten",
+      "netznutzungsentgelt": {
+        "leistungspreis_cent_per_kw": 7500,
+        "arbeitspreis_cent_per_kwh": {
+          "SHT": 3.72,
+          "SNT": 2.04,
+          "WHT": 4.67,
+          "WNT": 2.16
+        }
+      },
+      "netzverlustentgelt_cent_per_kwh": {
+        "SHT": 0.375,
+        "SNT": 0.375,
+        "WHT": 0.375,
+        "WNT": 0.375
+      }
+    },
+    {
+      "region": "Klagenfurt",
+      "netznutzungsentgelt": {
+        "leistungspreis_cent_per_kw": 5640,
+        "arbeitspreis_cent_per_kwh": {
+          "SHT": 2.71,
+          "SNT": 2.28,
+          "WHT": 3.2,
+          "WNT": 2.28
+        }
+      },
+      "netzverlustentgelt_cent_per_kwh": {
+        "SHT": 0.256,
+        "SNT": 0.256,
+        "WHT": 0.256,
+        "WNT": 0.256
+      }
+    },
+    {
+      "region": "Niederösterreich",
+      "netznutzungsentgelt": {
+        "leistungspreis_cent_per_kw": 3000,
+        "arbeitspreis_cent_per_kwh": {
+          "SHT": 3.56,
+          "SNT": 3.56,
+          "WHT": 3.56,
+          "WNT": 3.56
+        }
+      },
+      "netzverlustentgelt_cent_per_kwh": {
+        "SHT": 0.203,
+        "SNT": 0.203,
+        "WHT": 0.203,
+        "WNT": 0.203
+      }
+    },
+    {
+      "region": "Oberösterreich",
+      "netznutzungsentgelt": {
+        "leistungspreis_cent_per_kw": 4116,
+        "arbeitspreis_cent_per_kwh": {
+          "SHT": 3.57,
+          "SNT": 3.4,
+          "WHT": 3.8,
+          "WNT": 3.49
+        }
+      },
+      "netzverlustentgelt_cent_per_kwh": {
+        "SHT": 0.256,
+        "SNT": 0.256,
+        "WHT": 0.256,
+        "WNT": 0.256
+      }
+    },
+    {
+      "region": "Linz",
+      "netznutzungsentgelt": {
+        "leistungspreis_cent_per_kw": 4200,
+        "arbeitspreis_cent_per_kwh": {
+          "SHT": 2.33,
+          "SNT": 1.29,
+          "WHT": 2.33,
+          "WNT": 1.29
+        }
+      },
+      "netzverlustentgelt_cent_per_kwh": {
+        "SHT": 0.221,
+        "SNT": 0.221,
+        "WHT": 0.221,
+        "WNT": 0.221
+      }
+    },
+    {
+      "region": "Salzburg",
+      "netznutzungsentgelt": {
+        "leistungspreis_cent_per_kw": 4212,
+        "arbeitspreis_cent_per_kwh": {
+          "SHT": 2.3,
+          "SNT": 2.3,
+          "WHT": 2.3,
+          "WNT": 2.3
+        }
+      },
+      "netzverlustentgelt_cent_per_kwh": {
+        "SHT": 0.187,
+        "SNT": 0.187,
+        "WHT": 0.187,
+        "WNT": 0.187
+      }
+    },
+    {
+      "region": "Steiermark",
+      "netznutzungsentgelt": {
+        "leistungspreis_cent_per_kw": 4368,
+        "arbeitspreis_cent_per_kwh": {
+          "SHT": 4.08,
+          "SNT": 3.15,
+          "WHT": 4.08,
+          "WNT": 3.15
+        }
+      },
+      "netzverlustentgelt_cent_per_kwh": {
+        "SHT": 0.279,
+        "SNT": 0.279,
+        "WHT": 0.279,
+        "WNT": 0.279
+      }
+    },
+    {
+      "region": "Graz",
+      "netznutzungsentgelt": {
+        "leistungspreis_cent_per_kw": 3732,
+        "arbeitspreis_cent_per_kwh": {
+          "SHT": 3.87,
+          "SNT": 2.89,
+          "WHT": 3.87,
+          "WNT": 2.89
+        }
+      },
+      "netzverlustentgelt_cent_per_kwh": {
+        "SHT": 0.345,
+        "SNT": 0.345,
+        "WHT": 0.345,
+        "WNT": 0.345
+      }
+    },
+    {
+      "region": "Tirol",
+      "netznutzungsentgelt": {
+        "leistungspreis_cent_per_kw": 4188,
+        "arbeitspreis_cent_per_kwh": {
+          "SHT": 2.39,
+          "SNT": 1.7,
+          "WHT": 2.39,
+          "WNT": 1.7
+        }
+      },
+      "netzverlustentgelt_cent_per_kwh": {
+        "SHT": 0.26,
+        "SNT": 0.26,
+        "WHT": 0.26,
+        "WNT": 0.26
+      }
+    },
+    {
+      "region": "Innsbruck",
+      "netznutzungsentgelt": {
+        "leistungspreis_cent_per_kw": 5136,
+        "arbeitspreis_cent_per_kwh": {
+          "SHT": 3.48,
+          "SNT": 2.57,
+          "WHT": 3.48,
+          "WNT": 2.57
+        }
+      },
+      "netzverlustentgelt_cent_per_kwh": {
+        "SHT": 0.278,
+        "SNT": 0.278,
+        "WHT": 0.278,
+        "WNT": 0.278
+      }
+    },
+    {
+      "region": "Vorarlberg",
+      "netznutzungsentgelt": {
+        "leistungspreis_cent_per_kw": 3672,
+        "arbeitspreis_cent_per_kwh": {
+          "SHT": 1.63,
+          "SNT": 1.63,
+          "WHT": 1.63,
+          "WNT": 1.63
+        }
+      },
+      "netzverlustentgelt_cent_per_kwh": {
+        "SHT": 0.221,
+        "SNT": 0.221,
+        "WHT": 0.221,
+        "WNT": 0.221
+      }
+    },
+    {
+      "region": "Vorarlberg (Doppeltarif)",
+      "netznutzungsentgelt": {
+        "leistungspreis_cent_per_kw": 3672,
+        "arbeitspreis_cent_per_kwh": {
+          "SHT": 1.72,
+          "SNT": 1.4,
+          "WHT": 1.72,
+          "WNT": 1.4
+        }
+      },
+      "netzverlustentgelt_cent_per_kwh": {
+        "SHT": 0.221,
+        "SNT": 0.221,
+        "WHT": 0.221,
+        "WNT": 0.221
+      }
+    },
+    {
+      "region": "Wien",
+      "netznutzungsentgelt": {
+        "leistungspreis_cent_per_kw": 4548,
+        "arbeitspreis_cent_per_kwh": {
+          "SHT": 2.23,
+          "SNT": 2.23,
+          "WHT": 2.23,
+          "WNT": 2.23
+        }
+      },
+      "netzverlustentgelt_cent_per_kwh": {
+        "SHT": 0.349,
+        "SNT": 0.349,
+        "WHT": 0.349,
+        "WNT": 0.349
+      }
+    },
+    {
+      "region": "Kleinwalsertal",
+      "netznutzungsentgelt": {
+        "leistungspreis_cent_per_kw": 9276,
+        "arbeitspreis_cent_per_kwh": {
+          "SHT": 5.79,
+          "SNT": 5.79,
+          "WHT": 5.79,
+          "WNT": 5.79
+        }
+      },
+      "netzverlustentgelt_cent_per_kwh": {
+        "SHT": 0.232,
+        "SNT": 0.232,
+        "WHT": 0.232,
+        "WNT": 0.232
+      }
+    }
+  ],
+  "netzebene_7_nicht_gemessen": [
+    {
+      "region": "Burgenland",
+      "netznutzungsentgelt": {
+        "leistungspreis_cent_per_kw": 3600,
+        "arbeitspreis_cent_per_kwh": {
+          "SHT": 4.94,
+          "SNT": 4.94,
+          "WHT": 4.94,
+          "WNT": 4.94
+        }
+      },
+      "netzverlustentgelt_cent_per_kwh": {
+        "SHT": 0.223,
+        "SNT": 0.223,
+        "WHT": 0.223,
+        "WNT": 0.223
+      }
+    },
+    {
+      "region": "Kärnten",
+      "netznutzungsentgelt": {
+        "leistungspreis_cent_per_kw": 3600,
+        "arbeitspreis_cent_per_kwh": {
+          "SHT": 6.58,
+          "SNT": 6.58,
+          "WHT": 6.58,
+          "WNT": 6.58
+        }
+      },
+      "netzverlustentgelt_cent_per_kwh": {
+        "SHT": 0.375,
+        "SNT": 0.375,
+        "WHT": 0.375,
+        "WNT": 0.375
+      }
+    },
+    {
+      "region": "Klagenfurt",
+      "netznutzungsentgelt": {
+        "leistungspreis_cent_per_kw": 3600,
+        "arbeitspreis_cent_per_kwh": {
+          "SHT": 4.13,
+          "SNT": 4.13,
+          "WHT": 4.13,
+          "WNT": 4.13
+        }
+      },
+      "netzverlustentgelt_cent_per_kwh": {
+        "SHT": 0.256,
+        "SNT": 0.256,
+        "WHT": 0.256,
+        "WNT": 0.256
+      }
+    },
+    {
+      "region": "Niederösterreich",
+      "netznutzungsentgelt": {
+        "leistungspreis_cent_per_kw": 3600,
+        "arbeitspreis_cent_per_kwh": {
+          "SHT": 4.45,
+          "SNT": 4.45,
+          "WHT": 4.45,
+          "WNT": 4.45
+        }
+      },
+      "netzverlustentgelt_cent_per_kwh": {
+        "SHT": 0.203,
+        "SNT": 0.203,
+        "WHT": 0.203,
+        "WNT": 0.203
+      }
+    },
+    {
+      "region": "Oberösterreich",
+      "netznutzungsentgelt": {
+        "leistungspreis_cent_per_kw": 3600,
+        "arbeitspreis_cent_per_kwh": {
+          "SHT": 4.82,
+          "SNT": 4.82,
+          "WHT": 4.82,
+          "WNT": 4.82
+        }
+      },
+      "netzverlustentgelt_cent_per_kwh": {
+        "SHT": 0.256,
+        "SNT": 0.256,
+        "WHT": 0.256,
+        "WNT": 0.256
+      }
+    },
+    {
+      "region": "Linz",
+      "netznutzungsentgelt": {
+        "leistungspreis_cent_per_kw": 3600,
+        "arbeitspreis_cent_per_kwh": {
+          "SHT": 3.65,
+          "SNT": 3.65,
+          "WHT": 3.65,
+          "WNT": 3.65
+        }
+      },
+      "netzverlustentgelt_cent_per_kwh": {
+        "SHT": 0.221,
+        "SNT": 0.221,
+        "WHT": 0.221,
+        "WNT": 0.221
+      }
+    },
+    {
+      "region": "Salzburg",
+      "netznutzungsentgelt": {
+        "leistungspreis_cent_per_kw": 3600,
+        "arbeitspreis_cent_per_kwh": {
+          "SHT": 4.05,
+          "SNT": 4.05,
+          "WHT": 4.05,
+          "WNT": 4.05
+        }
+      },
+      "netzverlustentgelt_cent_per_kwh": {
+        "SHT": 0.187,
+        "SNT": 0.187,
+        "WHT": 0.187,
+        "WNT": 0.187
+      }
+    },
+    {
+      "region": "Steiermark",
+      "netznutzungsentgelt": {
+        "leistungspreis_cent_per_kw": 3600,
+        "arbeitspreis_cent_per_kwh": {
+          "SHT": 5.13,
+          "SNT": 5.13,
+          "WHT": 5.13,
+          "WNT": 5.13
+        }
+      },
+      "netzverlustentgelt_cent_per_kwh": {
+        "SHT": 0.279,
+        "SNT": 0.279,
+        "WHT": 0.279,
+        "WNT": 0.279
+      }
+    },
+    {
+      "region": "Steiermark (Doppeltarif)",
+      "netznutzungsentgelt": {
+        "leistungspreis_cent_per_kw": 3600,
+        "arbeitspreis_cent_per_kwh": {
+          "SHT": 5.77,
+          "SNT": 2.91,
+          "WHT": 5.77,
+          "WNT": 2.91
+        }
+      },
+      "netzverlustentgelt_cent_per_kwh": {
+        "SHT": 0.279,
+        "SNT": 0.279,
+        "WHT": 0.279,
+        "WNT": 0.279
+      }
+    },
+    {
+      "region": "Graz",
+      "netznutzungsentgelt": {
+        "leistungspreis_cent_per_kw": 3600,
+        "arbeitspreis_cent_per_kwh": {
+          "SHT": 3.87,
+          "SNT": 3.87,
+          "WHT": 3.87,
+          "WNT": 3.87
+        }
+      },
+      "netzverlustentgelt_cent_per_kwh": {
+        "SHT": 0.345,
+        "SNT": 0.345,
+        "WHT": 0.345,
+        "WNT": 0.345
+      }
+    },
+    {
+      "region": "Graz (Doppeltarif)",
+      "netznutzungsentgelt": {
+        "leistungspreis_cent_per_kw": 3600,
+        "arbeitspreis_cent_per_kwh": {
+          "SHT": 4.5,
+          "SNT": 2.17,
+          "WHT": 4.5,
+          "WNT": 2.17
+        }
+      },
+      "netzverlustentgelt_cent_per_kwh": {
+        "SHT": 0.345,
+        "SNT": 0.345,
+        "WHT": 0.345,
+        "WNT": 0.345
+      }
+    },
+    {
+      "region": "Tirol",
+      "netznutzungsentgelt": {
+        "leistungspreis_cent_per_kw": 3600,
+        "arbeitspreis_cent_per_kwh": {
+          "SHT": 3.97,
+          "SNT": 3.97,
+          "WHT": 3.97,
+          "WNT": 3.97
+        }
+      },
+      "netzverlustentgelt_cent_per_kwh": {
+        "SHT": 0.26,
+        "SNT": 0.26,
+        "WHT": 0.26,
+        "WNT": 0.26
+      }
+    },
+    {
+      "region": "Tirol (Doppeltarif)",
+      "netznutzungsentgelt": {
+        "leistungspreis_cent_per_kw": 3600,
+        "arbeitspreis_cent_per_kwh": {
+          "SHT": 4.62,
+          "SNT": 2.74,
+          "WHT": 4.62,
+          "WNT": 2.74
+        }
+      },
+      "netzverlustentgelt_cent_per_kwh": {
+        "SHT": 0.26,
+        "SNT": 0.26,
+        "WHT": 0.26,
+        "WNT": 0.26
+      }
+    },
+    {
+      "region": "Innsbruck",
+      "netznutzungsentgelt": {
+        "leistungspreis_cent_per_kw": 3600,
+        "arbeitspreis_cent_per_kwh": {
+          "SHT": 4.88,
+          "SNT": 4.88,
+          "WHT": 4.88,
+          "WNT": 4.88
+        }
+      },
+      "netzverlustentgelt_cent_per_kwh": {
+        "SHT": 0.278,
+        "SNT": 0.278,
+        "WHT": 0.278,
+        "WNT": 0.278
+      }
+    },
+    {
+      "region": "Vorarlberg",
+      "netznutzungsentgelt": {
+        "leistungspreis_cent_per_kw": 3600,
+        "arbeitspreis_cent_per_kwh": {
+          "SHT": 3.14,
+          "SNT": 3.14,
+          "WHT": 3.14,
+          "WNT": 3.14
+        }
+      },
+      "netzverlustentgelt_cent_per_kwh": {
+        "SHT": 0.221,
+        "SNT": 0.221,
+        "WHT": 0.221,
+        "WNT": 0.221
+      }
+    },
+    {
+      "region": "Vorarlberg (Doppeltarif)",
+      "netznutzungsentgelt": {
+        "leistungspreis_cent_per_kw": 3600,
+        "arbeitspreis_cent_per_kwh": {
+          "SHT": 3.18,
+          "SNT": 1.7,
+          "WHT": 3.18,
+          "WNT": 1.7
+        }
+      },
+      "netzverlustentgelt_cent_per_kwh": {
+        "SHT": 0.221,
+        "SNT": 0.221,
+        "WHT": 0.221,
+        "WNT": 0.221
+      }
+    },
+    {
+      "region": "Wien",
+      "netznutzungsentgelt": {
+        "leistungspreis_cent_per_kw": 3600,
+        "arbeitspreis_cent_per_kwh": {
+          "SHT": 3.66,
+          "SNT": 3.66,
+          "WHT": 3.66,
+          "WNT": 3.66
+        }
+      },
+      "netzverlustentgelt_cent_per_kwh": {
+        "SHT": 0.349,
+        "SNT": 0.349,
+        "WHT": 0.349,
+        "WNT": 0.349
+      }
+    },
+    {
+      "region": "Kleinwalsertal",
+      "netznutzungsentgelt": {
+        "leistungspreis_cent_per_kw": 3600,
+        "arbeitspreis_cent_per_kwh": {
+          "SHT": 9.05,
+          "SNT": 9.05,
+          "WHT": 9.05,
+          "WNT": 9.05
+        }
+      },
+      "netzverlustentgelt_cent_per_kwh": {
+        "SHT": 0.232,
+        "SNT": 0.232,
+        "WHT": 0.232,
+        "WNT": 0.232
+      }
+    }
+  ],
+  "netzebene_7_unterbrechbar": [
+    {
+      "region": "Burgenland",
+      "netznutzungsentgelt": {
+        "leistungspreis_cent_per_kw": 0,
+        "arbeitspreis_cent_per_kwh": {
+          "SHT": 3.08,
+          "SNT": 3.08,
+          "WHT": 3.08,
+          "WNT": 3.08
+        }
+      },
+      "netzverlustentgelt_cent_per_kwh": {
+        "SHT": 0.223,
+        "SNT": 0.223,
+        "WHT": 0.223,
+        "WNT": 0.223
+      }
+    },
+    {
+      "region": "Kärnten",
+      "netznutzungsentgelt": {
+        "leistungspreis_cent_per_kw": 0,
+        "arbeitspreis_cent_per_kwh": {
+          "SHT": 3.79,
+          "SNT": 3.79,
+          "WHT": 3.79,
+          "WNT": 3.79
+        }
+      },
+      "netzverlustentgelt_cent_per_kwh": {
+        "SHT": 0.375,
+        "SNT": 0.375,
+        "WHT": 0.375,
+        "WNT": 0.375
+      }
+    },
+    {
+      "region": "Klagenfurt",
+      "netznutzungsentgelt": {
+        "leistungspreis_cent_per_kw": 0,
+        "arbeitspreis_cent_per_kwh": {
+          "SHT": 2.69,
+          "SNT": 2.69,
+          "WHT": 2.69,
+          "WNT": 2.69
+        }
+      },
+      "netzverlustentgelt_cent_per_kwh": {
+        "SHT": 0.256,
+        "SNT": 0.256,
+        "WHT": 0.256,
+        "WNT": 0.256
+      }
+    },
+    {
+      "region": "Niederösterreich",
+      "netznutzungsentgelt": {
+        "leistungspreis_cent_per_kw": 0,
+        "arbeitspreis_cent_per_kwh": {
+          "SHT": 3.56,
+          "SNT": 3.56,
+          "WHT": 3.56,
+          "WNT": 3.56
+        }
+      },
+      "netzverlustentgelt_cent_per_kwh": {
+        "SHT": 0.203,
+        "SNT": 0.203,
+        "WHT": 0.203,
+        "WNT": 0.203
+      }
+    },
+    {
+      "region": "Oberösterreich",
+      "netznutzungsentgelt": {
+        "leistungspreis_cent_per_kw": 0,
+        "arbeitspreis_cent_per_kwh": {
+          "SHT": 2.71,
+          "SNT": 2.71,
+          "WHT": 2.71,
+          "WNT": 2.71
+        }
+      },
+      "netzverlustentgelt_cent_per_kwh": {
+        "SHT": 0.256,
+        "SNT": 0.256,
+        "WHT": 0.256,
+        "WNT": 0.256
+      }
+    },
+    {
+      "region": "Linz",
+      "netznutzungsentgelt": {
+        "leistungspreis_cent_per_kw": 0,
+        "arbeitspreis_cent_per_kwh": {
+          "SHT": 3.2,
+          "SNT": 3.2,
+          "WHT": 3.2,
+          "WNT": 3.2
+        }
+      },
+      "netzverlustentgelt_cent_per_kwh": {
+        "SHT": 0.221,
+        "SNT": 0.221,
+        "WHT": 0.221,
+        "WNT": 0.221
+      }
+    },
+    {
+      "region": "Salzburg",
+      "netznutzungsentgelt": {
+        "leistungspreis_cent_per_kw": 0,
+        "arbeitspreis_cent_per_kwh": {
+          "SHT": 2.4,
+          "SNT": 1.9,
+          "WHT": 2.4,
+          "WNT": 1.9
+        }
+      },
+      "netzverlustentgelt_cent_per_kwh": {
+        "SHT": 0.187,
+        "SNT": 0.187,
+        "WHT": 0.187,
+        "WNT": 0.187
+      }
+    },
+    {
+      "region": "Steiermark",
+      "netznutzungsentgelt": {
+        "leistungspreis_cent_per_kw": 0,
+        "arbeitspreis_cent_per_kwh": {
+          "SHT": 4.26,
+          "SNT": 2.46,
+          "WHT": 4.26,
+          "WNT": 2.46
+        }
+      },
+      "netzverlustentgelt_cent_per_kwh": {
+        "SHT": 0.279,
+        "SNT": 0.279,
+        "WHT": 0.279,
+        "WNT": 0.279
+      }
+    },
+    {
+      "region": "Graz",
+      "netznutzungsentgelt": {
+        "leistungspreis_cent_per_kw": 0,
+        "arbeitspreis_cent_per_kwh": {
+          "SHT": 3.69,
+          "SNT": 2.35,
+          "WHT": 3.69,
+          "WNT": 2.35
+        }
+      },
+      "netzverlustentgelt_cent_per_kwh": {
+        "SHT": 0.345,
+        "SNT": 0.345,
+        "WHT": 0.345,
+        "WNT": 0.345
+      }
+    },
+    {
+      "region": "Tirol",
+      "netznutzungsentgelt": {
+        "leistungspreis_cent_per_kw": 0,
+        "arbeitspreis_cent_per_kwh": {
+          "SHT": 4.54,
+          "SNT": 3.16,
+          "WHT": 4.54,
+          "WNT": 3.16
+        }
+      },
+      "netzverlustentgelt_cent_per_kwh": {
+        "SHT": 0.26,
+        "SNT": 0.26,
+        "WHT": 0.26,
+        "WNT": 0.26
+      }
+    },
+    {
+      "region": "Innsbruck",
+      "netznutzungsentgelt": {
+        "leistungspreis_cent_per_kw": 0,
+        "arbeitspreis_cent_per_kwh": {
+          "SHT": 2.57,
+          "SNT": 2.57,
+          "WHT": 2.57,
+          "WNT": 2.57
+        }
+      },
+      "netzverlustentgelt_cent_per_kwh": {
+        "SHT": 0.278,
+        "SNT": 0.278,
+        "WHT": 0.278,
+        "WNT": 0.278
+      }
+    },
+    {
+      "region": "Vorarlberg",
+      "netznutzungsentgelt": {
+        "leistungspreis_cent_per_kw": 0,
+        "arbeitspreis_cent_per_kwh": {
+          "SHT": 2.41,
+          "SNT": 2.41,
+          "WHT": 2.41,
+          "WNT": 2.41
+        }
+      },
+      "netzverlustentgelt_cent_per_kwh": {
+        "SHT": 0.221,
+        "SNT": 0.221,
+        "WHT": 0.221,
+        "WNT": 0.221
+      }
+    },
+    {
+      "region": "Wien",
+      "netznutzungsentgelt": {
+        "leistungspreis_cent_per_kw": 0,
+        "arbeitspreis_cent_per_kwh": {
+          "SHT": 2.13,
+          "SNT": 2.13,
+          "WHT": 2.13,
+          "WNT": 2.13
+        }
+      },
+      "netzverlustentgelt_cent_per_kwh": {
+        "SHT": 0.349,
+        "SNT": 0.349,
+        "WHT": 0.349,
+        "WNT": 0.349
+      }
+    },
+    {
+      "region": "Kleinwalsertal",
+      "netznutzungsentgelt": {
+        "leistungspreis_cent_per_kw": 0,
+        "arbeitspreis_cent_per_kwh": {
+          "SHT": 4.42,
+          "SNT": 4.42,
+          "WHT": 4.42,
+          "WNT": 4.42
+        }
+      },
+      "netzverlustentgelt_cent_per_kwh": {
+        "SHT": 0.232,
+        "SNT": 0.232,
+        "WHT": 0.232,
+        "WNT": 0.232
+      }
+    }
+  ]
+}

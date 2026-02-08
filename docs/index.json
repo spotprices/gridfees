@@ -1,0 +1,94 @@
+{
+  "description": "Austrian grid fees (Systemnutzungsentgelte) according to SNE-V",
+  "source": "E-Control Austria, SNE-V (Systemnutzungsentgelte-Verordnung)",
+  "latest": "v1/latest.json",
+  "all": "v1/all.json",
+  "tariff_periods": {
+    "SHT": "Sommerhochtarif (Summer high tariff: Apr-Sep, 06:00-22:00)",
+    "SNT": "Sommerniedertarif (Summer low tariff: Apr-Sep, 22:00-06:00)",
+    "WHT": "Winterhochtarif (Winter high tariff: Oct-Mar, 06:00-22:00)",
+    "WNT": "Winterniedertarif (Winter low tariff: Oct-Mar, 22:00-06:00)"
+  },
+  "network_levels": {
+    "netzebene_1": "Höchstspannungsebene (Extra-high voltage: 220/380 kV)",
+    "netzebene_2": "Umspannung Höchst-/Hochspannung",
+    "netzebene_3": "Hochspannungsebene (High voltage: 110 kV)",
+    "netzebene_4": "Umspannung Hoch-/Mittelspannung",
+    "netzebene_5": "Mittelspannungsebene (Medium voltage: 1-36 kV)",
+    "netzebene_6": "Umspannung Mittel-/Niederspannung",
+    "netzebene_7": "Niederspannungsebene (Low voltage: 0.4 kV)"
+  },
+  "fee_components": {
+    "netznutzungsentgelt": "Grid usage fee (Leistungspreis = demand charge in cent/kW, Arbeitspreis = energy charge in cent/kWh)",
+    "netzverlustentgelt": "Network loss fee in cent/kWh",
+    "nettokomponente": "Net component (for NE1/NE2)",
+    "bruttokomponente": "Gross component (for NE1)"
+  },
+  "amendments": [
+    {
+      "id": "2026",
+      "title": "SNE-V 2018 Novelle 2026",
+      "url": "v1/amendments/2026.json"
+    },
+    {
+      "id": "2025",
+      "title": "SNE-V 2018 Novelle 2025",
+      "url": "v1/amendments/2025.json"
+    },
+    {
+      "id": "2024",
+      "title": "SNE-V 2018 Novelle 2024",
+      "url": "v1/amendments/2024.json"
+    },
+    {
+      "id": "2023_2",
+      "title": "SNE-V 2018 - 2. Novelle 2023 - gültig von März 2023 bis Dezember 2023",
+      "url": "v1/amendments/2023_2.json"
+    },
+    {
+      "id": "2023_1",
+      "title": "SNE-V 2018 Novelle 2023",
+      "url": "v1/amendments/2023_1.json"
+    },
+    {
+      "id": "2022",
+      "title": "SNE-V 2018 Novelle 2022",
+      "url": "v1/amendments/2022.json"
+    },
+    {
+      "id": "2021",
+      "title": "SNE-V 2018 Novelle 2021",
+      "url": "v1/amendments/2021.json"
+    },
+    {
+      "id": "2020",
+      "title": "SNE-V 2018 Novelle 2020",
+      "url": "v1/amendments/2020.json"
+    },
+    {
+      "id": "2019",
+      "title": "SNE-V 2018 Novelle 2019",
+      "url": "v1/amendments/2019.json"
+    },
+    {
+      "id": "2018",
+      "title": "SNE - V 2018",
+      "url": "v1/amendments/2018.json"
+    },
+    {
+      "id": "2017",
+      "title": "SNE - VO 2017",
+      "url": "v1/amendments/2017.json"
+    },
+    {
+      "id": "2016",
+      "title": "SNE - VO 2016",
+      "url": "v1/amendments/2016.json"
+    },
+    {
+      "id": "2015",
+      "title": "SNE - VO 2015",
+      "url": "v1/amendments/2015.json"
+    }
+  ]
+}
