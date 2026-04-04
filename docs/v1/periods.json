@@ -1,0 +1,96 @@
+{
+  "description": "Validity periods for each SNE-V amendment, with links to the corresponding tariff data.",
+  "periods": [
+    {
+      "id": "2026",
+      "title": "SNE-V 2018 Novelle 2026",
+      "valid_from": "2026-01-01",
+      "valid_to": null,
+      "url": "amendments/2026.json"
+    },
+    {
+      "id": "2025",
+      "title": "SNE-V 2018 Novelle 2025",
+      "valid_from": "2025-01-01",
+      "valid_to": "2025-12-31",
+      "url": "amendments/2025.json"
+    },
+    {
+      "id": "2024",
+      "title": "SNE-V 2018 Novelle 2024",
+      "valid_from": "2024-01-01",
+      "valid_to": "2024-12-31",
+      "url": "amendments/2024.json"
+    },
+    {
+      "id": "2023_2",
+      "title": "SNE-V 2018 - 2. Novelle 2023 - gültig von März 2023 bis Dezember 2023",
+      "valid_from": "2023-03-01",
+      "valid_to": "2023-12-31",
+      "url": "amendments/2023_2.json"
+    },
+    {
+      "id": "2023_1",
+      "title": "SNE-V 2018 Novelle 2023",
+      "valid_from": "2023-01-01",
+      "valid_to": "2023-02-28",
+      "url": "amendments/2023_1.json"
+    },
+    {
+      "id": "2022",
+      "title": "SNE-V 2018 Novelle 2022",
+      "valid_from": "2022-01-01",
+      "valid_to": "2022-12-31",
+      "url": "amendments/2022.json"
+    },
+    {
+      "id": "2021",
+      "title": "SNE-V 2018 Novelle 2021",
+      "valid_from": "2021-01-01",
+      "valid_to": "2021-12-31",
+      "url": "amendments/2021.json"
+    },
+    {
+      "id": "2020",
+      "title": "SNE-V 2018 Novelle 2020",
+      "valid_from": "2020-01-01",
+      "valid_to": "2020-12-31",
+      "url": "amendments/2020.json"
+    },
+    {
+      "id": "2019",
+      "title": "SNE-V 2018 Novelle 2019",
+      "valid_from": "2019-01-01",
+      "valid_to": "2019-12-31",
+      "url": "amendments/2019.json"
+    },
+    {
+      "id": "2018",
+      "title": "SNE - V 2018",
+      "valid_from": "2018-01-01",
+      "valid_to": "2018-12-31",
+      "url": "amendments/2018.json"
+    },
+    {
+      "id": "2017",
+      "title": "SNE - VO 2017",
+      "valid_from": "2017-01-01",
+      "valid_to": "2017-12-31",
+      "url": "amendments/2017.json"
+    },
+    {
+      "id": "2016",
+      "title": "SNE - VO 2016",
+      "valid_from": "2016-01-01",
+      "valid_to": "2016-12-31",
+      "url": "amendments/2016.json"
+    },
+    {
+      "id": "2015",
+      "title": "SNE - VO 2015",
+      "valid_from": "2015-01-01",
+      "valid_to": "2015-12-31",
+      "url": "amendments/2015.json"
+    }
+  ]
+}

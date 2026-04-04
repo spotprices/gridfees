@@ -43,11 +43,29 @@ SHEET_MAP = {
     "Novelle 2015": "2015",
 }
 
+# Validity periods for each amendment (valid_from, valid_to).
+# valid_to is None for the currently active amendment.
+PERIODS = {
+    "2026": ("2026-01-01", None),
+    "2025": ("2025-01-01", "2025-12-31"),
+    "2024": ("2024-01-01", "2024-12-31"),
+    "2023_2": ("2023-03-01", "2023-12-31"),
+    "2023_1": ("2023-01-01", "2023-02-28"),
+    "2022": ("2022-01-01", "2022-12-31"),
+    "2021": ("2021-01-01", "2021-12-31"),
+    "2020": ("2020-01-01", "2020-12-31"),
+    "2019": ("2019-01-01", "2019-12-31"),
+    "2018": ("2018-01-01", "2018-12-31"),
+    "2017": ("2017-01-01", "2017-12-31"),
+    "2016": ("2016-01-01", "2016-12-31"),
+    "2015": ("2015-01-01", "2015-12-31"),
+}
+
 TARIFF_PERIODS = {
-    "SHT": "Sommerhochtarif (Summer high tariff: Apr-Sep, 06:00-22:00)",
-    "SNT": "Sommerniedertarif (Summer low tariff: Apr-Sep, 22:00-06:00)",
-    "WHT": "Winterhochtarif (Winter high tariff: Oct-Mar, 06:00-22:00)",
-    "WNT": "Winterniedertarif (Winter low tariff: Oct-Mar, 22:00-06:00)",
+    "SHT": "Sommer-Hochtarifzeit (Summer peak: Apr-Sep)",
+    "SNT": "Sommer-Niedertarifzeit (Summer off-peak: Apr-Sep)",
+    "WHT": "Winter-Hochtarifzeit (Winter peak: Oct-Mar)",
+    "WNT": "Winter-Niedertarifzeit (Winter off-peak: Oct-Mar)",
 }
 
 NETWORK_LEVELS = {
@@ -177,9 +195,9 @@ def parse_ne_block_simple(ws, section_row, max_entries=25):
             "region": name,
             "netznutzungsentgelt": {
                 "leistungspreis_cent_per_kw": num(cell(ws, E, r)),
-                "arbeitspreis_cent_per_kwh": num(cell(ws, F, r)),
+                "arbeitspreis_cent_per_kwh": {"AP": num(cell(ws, F, r))},
             },
-            "netzverlustentgelt_cent_per_kwh": num(cell(ws, I, r)),
+            "netzverlustentgelt_cent_per_kwh": {"AP": num(cell(ws, I, r))},
         })
     return regions
 
@@ -241,10 +259,9 @@ def parse_ne7_gem_simple(ws, section_row, max_entries=20):
             "region": name,
             "netznutzungsentgelt": {
                 "leistungspreis_cent_per_kw": num(cell(ws, E, r)),
-                "arbeitspreis_cent_per_kwh": num(cell(ws, F, r)),
-                "schwachlast_nachttarif_arbeitspreis_cent_per_kwh": num(cell(ws, G, r)),
+                "arbeitspreis_cent_per_kwh": {"AP": num(cell(ws, F, r)), "SNAP": num(cell(ws, G, r))},
             },
-            "netzverlustentgelt_cent_per_kwh": num(cell(ws, I, r)),
+            "netzverlustentgelt_cent_per_kwh": {"AP": num(cell(ws, I, r))},
         })
     return regions
 
@@ -298,8 +315,7 @@ def parse_ne7_nichtgem_simple(ws, section_row, max_entries=25):
             "region": name,
             "netznutzungsentgelt": {
                 "leistungspreis_cent_per_kw": num(cell(ws, E, r)),
-                "arbeitspreis_cent_per_kwh": num(cell(ws, F, r)),
-                "schwachlast_nachttarif_arbeitspreis_cent_per_kwh": num(cell(ws, G, r)),
+                "arbeitspreis_cent_per_kwh": {"AP": num(cell(ws, F, r)), "SNAP": num(cell(ws, G, r))},
             },
         }
         dt_ap = num(cell(ws, H, r))
@@ -307,7 +323,7 @@ def parse_ne7_nichtgem_simple(ws, section_row, max_entries=25):
         if dt_ap is not None:
             entry["netznutzungsentgelt"]["doppeltarif_tagarbeitspreis_cent_per_kwh"] = dt_ap
             entry["netznutzungsentgelt"]["doppeltarif_nachtarbeitspreis_cent_per_kwh"] = dt_nap
-        entry["netzverlustentgelt_cent_per_kwh"] = num(cell(ws, J, r))
+        entry["netzverlustentgelt_cent_per_kwh"] = {"AP": num(cell(ws, J, r))}
         regions.append(entry)
     return regions
 
@@ -361,10 +377,9 @@ def parse_ne7_unterbrechbar_simple(ws, section_row, max_entries=20):
             "region": name,
             "netznutzungsentgelt": {
                 "leistungspreis_cent_per_kw": num(cell(ws, E, r)),
-                "arbeitspreis_cent_per_kwh": num(cell(ws, F, r)),
-                "schwachlast_nachttarif_arbeitspreis_cent_per_kwh": num(cell(ws, G, r)),
+                "arbeitspreis_cent_per_kwh": {"AP": num(cell(ws, F, r)), "SNAP": num(cell(ws, G, r))},
             },
-            "netzverlustentgelt_cent_per_kwh": num(cell(ws, I, r)),
+            "netzverlustentgelt_cent_per_kwh": {"AP": num(cell(ws, I, r))},
         })
     return regions
 
@@ -504,7 +519,25 @@ def main():
     }
     write_json(os.path.join(V1_DIR, "all.json"), all_data)
 
-    # 4. Write index.json
+    # 4. Write periods.json
+    print("\nWriting periods.json:")
+    periods_list = []
+    for key in sorted(amendments.keys(), reverse=True):
+        valid_from, valid_to = PERIODS[key]
+        periods_list.append({
+            "id": key,
+            "title": amendments[key]["title"],
+            "valid_from": valid_from,
+            "valid_to": valid_to,
+            "url": f"amendments/{key}.json",
+        })
+    periods_data = {
+        "description": "Validity periods for each SNE-V amendment, with links to the corresponding tariff data.",
+        "periods": periods_list,
+    }
+    write_json(os.path.join(V1_DIR, "periods.json"), periods_data)
+
+    # 5. Write index.json
     print("\nWriting index.json:")
     amendment_index = []
     for key in sorted(amendments.keys(), reverse=True):
@@ -519,6 +552,7 @@ def main():
         "source": "E-Control Austria, SNE-V (Systemnutzungsentgelte-Verordnung)",
         "latest": f"v1/latest.json",
         "all": f"v1/all.json",
+        "periods": f"v1/periods.json",
         "tariff_periods": TARIFF_PERIODS,
         "network_levels": NETWORK_LEVELS,
         "fee_components": FEE_COMPONENTS,

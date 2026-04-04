@@ -1,0 +1,402 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://spotprices.github.io/gridfees/v1/schema.json",
+  "title": "SNE-V Amendment",
+  "description": "Austrian grid fees (Systemnutzungsentgelte) for one amendment (Novelle) of the SNE-V regulation.",
+  "type": "object",
+  "required": [
+    "title",
+    "unit_info",
+    "netzebene_1",
+    "netzebene_2",
+    "netzebene_3",
+    "netzebene_4",
+    "netzebene_5",
+    "netzebene_6",
+    "netzebene_7_gemessen",
+    "netzebene_7_nicht_gemessen",
+    "netzebene_7_unterbrechbar"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "title": {
+      "type": "string",
+      "description": "Title of the amendment, e.g. 'SNE-V 2018 Novelle 2026'."
+    },
+    "unit_info": {
+      "type": "string",
+      "description": "Human-readable note about the units used."
+    },
+    "netzverlustentgelt_einspeiser_cent_per_kwh": {
+      "type": "number",
+      "description": "Network loss fee for feed-in (Einspeiser), applies to all network levels. In cent/kWh."
+    },
+    "netzebene_1": {
+      "type": "array",
+      "description": "Extra-high voltage level (Höchstspannungsebene, 220/380 kV).",
+      "items": { "$ref": "#/$defs/netzebene_1_entry" }
+    },
+    "netzebene_2": {
+      "type": "array",
+      "description": "Transformation extra-high/high voltage (Umspannung Höchst-/Hochspannung).",
+      "items": { "$ref": "#/$defs/netzebene_2_entry" }
+    },
+    "netzebene_3": {
+      "type": "array",
+      "description": "High voltage level (Hochspannungsebene, 110 kV).",
+      "items": { "$ref": "#/$defs/netzebene_3_to_6_entry" }
+    },
+    "netzebene_4": {
+      "type": "array",
+      "description": "Transformation high/medium voltage (Umspannung Hoch-/Mittelspannung).",
+      "items": { "$ref": "#/$defs/netzebene_3_to_6_entry" }
+    },
+    "netzebene_5": {
+      "type": "array",
+      "description": "Medium voltage level (Mittelspannungsebene, 1-36 kV).",
+      "items": { "$ref": "#/$defs/netzebene_3_to_6_entry" }
+    },
+    "netzebene_6": {
+      "type": "array",
+      "description": "Transformation medium/low voltage (Umspannung Mittel-/Niederspannung).",
+      "items": { "$ref": "#/$defs/netzebene_3_to_6_entry" }
+    },
+    "netzebene_7_gemessen": {
+      "type": "array",
+      "description": "Low voltage, metered customers (Niederspannungsebene gemessen, 0.4 kV).",
+      "items": { "$ref": "#/$defs/netzebene_7_gemessen_entry" }
+    },
+    "netzebene_7_nicht_gemessen": {
+      "type": "array",
+      "description": "Low voltage, non-metered customers (Niederspannungsebene nicht gemessen).",
+      "items": { "$ref": "#/$defs/netzebene_7_nicht_gemessen_entry" }
+    },
+    "netzebene_7_unterbrechbar": {
+      "type": "array",
+      "description": "Low voltage, interruptible supply (Niederspannungsebene unterbrechbar).",
+      "items": { "$ref": "#/$defs/netzebene_7_unterbrechbar_entry" }
+    }
+  },
+  "$defs": {
+    "netzebene_1_entry": {
+      "type": "object",
+      "required": ["region", "netznutzungsentgelt", "netzverlustentgelt_cent_per_kwh"],
+      "additionalProperties": false,
+      "properties": {
+        "region": { "type": "string" },
+        "netznutzungsentgelt": {
+          "type": "object",
+          "required": ["nettokomponente", "bruttokomponente_cent_per_kwh"],
+          "additionalProperties": false,
+          "properties": {
+            "nettokomponente": { "$ref": "#/$defs/nettokomponente" },
+            "bruttokomponente_cent_per_kwh": {
+              "type": "number",
+              "description": "Gross component in cent/kWh."
+            }
+          }
+        },
+        "netzverlustentgelt_cent_per_kwh": {
+          "type": "number",
+          "description": "Network loss fee in cent/kWh."
+        }
+      }
+    },
+    "netzebene_2_entry": {
+      "type": "object",
+      "required": ["region", "netznutzungsentgelt", "netzverlustentgelt_cent_per_kwh"],
+      "additionalProperties": false,
+      "properties": {
+        "region": { "type": "string" },
+        "netznutzungsentgelt": {
+          "oneOf": [
+            {
+              "type": "object",
+              "required": ["nettokomponente"],
+              "additionalProperties": false,
+              "properties": {
+                "nettokomponente": { "$ref": "#/$defs/nettokomponente" }
+              }
+            },
+            {
+              "type": "object",
+              "required": ["note"],
+              "additionalProperties": false,
+              "description": "Used when tariffs are included in another level (e.g. Tirol/Vorarlberg in NE3).",
+              "properties": {
+                "note": { "type": "string" }
+              }
+            }
+          ]
+        },
+        "netzverlustentgelt_cent_per_kwh": {
+          "type": ["number", "null"],
+          "description": "Network loss fee in cent/kWh. Null when tariffs are included in another level."
+        }
+      }
+    },
+    "netzebene_3_to_6_entry": {
+      "type": "object",
+      "required": ["region", "netznutzungsentgelt", "netzverlustentgelt_cent_per_kwh"],
+      "additionalProperties": false,
+      "properties": {
+        "region": { "type": "string" },
+        "netznutzungsentgelt": {
+          "type": "object",
+          "required": ["leistungspreis_cent_per_kw", "arbeitspreis_cent_per_kwh"],
+          "additionalProperties": false,
+          "properties": {
+            "leistungspreis_cent_per_kw": {
+              "type": ["number", "null"],
+              "description": "Demand charge in cent/kW. Null when data is not available for the region."
+            },
+            "arbeitspreis_cent_per_kwh": { "$ref": "#/$defs/arbeitspreis_nullable" }
+          }
+        },
+        "netzverlustentgelt_cent_per_kwh": { "$ref": "#/$defs/netzverlustentgelt_seasonal_nullable" },
+        "netzverlustentgelt_einspeiser_cent_per_kwh": {
+          "description": "Per-region feed-in network loss fee, present only in 2. Novelle 2023.",
+          "$ref": "#/$defs/netzverlustentgelt_seasonal"
+        }
+      }
+    },
+    "netzebene_7_gemessen_entry": {
+      "type": "object",
+      "required": ["region", "netznutzungsentgelt", "netzverlustentgelt_cent_per_kwh"],
+      "additionalProperties": false,
+      "properties": {
+        "region": { "type": "string" },
+        "netznutzungsentgelt": {
+          "type": "object",
+          "required": ["leistungspreis_cent_per_kw", "arbeitspreis_cent_per_kwh"],
+          "additionalProperties": false,
+          "properties": {
+            "leistungspreis_cent_per_kw": {
+              "type": "number",
+              "description": "Demand charge in cent/kW."
+            },
+            "arbeitspreis_cent_per_kwh": { "$ref": "#/$defs/arbeitspreis_ne7" }
+          }
+        },
+        "netzverlustentgelt_cent_per_kwh": { "$ref": "#/$defs/netzverlustentgelt_seasonal" }
+      }
+    },
+    "netzebene_7_nicht_gemessen_entry": {
+      "type": "object",
+      "required": ["region", "netznutzungsentgelt", "netzverlustentgelt_cent_per_kwh"],
+      "additionalProperties": false,
+      "properties": {
+        "region": { "type": "string" },
+        "netznutzungsentgelt": {
+          "type": "object",
+          "required": ["leistungspreis_cent_per_kw", "arbeitspreis_cent_per_kwh"],
+          "additionalProperties": false,
+          "properties": {
+            "leistungspreis_cent_per_kw": {
+              "type": "number",
+              "description": "Demand charge in cent/kW."
+            },
+            "arbeitspreis_cent_per_kwh": { "$ref": "#/$defs/arbeitspreis_ne7_nullable" },
+            "doppeltarif_tagarbeitspreis_cent_per_kwh": {
+              "type": "number",
+              "description": "Day energy charge for dual-tariff regions (Doppeltarif Tag) in cent/kWh."
+            },
+            "doppeltarif_nachtarbeitspreis_cent_per_kwh": {
+              "type": "number",
+              "description": "Night energy charge for dual-tariff regions (Doppeltarif Nacht) in cent/kWh."
+            }
+          }
+        },
+        "netzverlustentgelt_cent_per_kwh": { "$ref": "#/$defs/netzverlustentgelt_seasonal" }
+      }
+    },
+    "netzebene_7_unterbrechbar_entry": {
+      "type": "object",
+      "required": ["region", "netznutzungsentgelt", "netzverlustentgelt_cent_per_kwh"],
+      "additionalProperties": false,
+      "properties": {
+        "region": { "type": "string" },
+        "netznutzungsentgelt": {
+          "type": "object",
+          "required": ["leistungspreis_cent_per_kw", "arbeitspreis_cent_per_kwh"],
+          "additionalProperties": false,
+          "properties": {
+            "leistungspreis_cent_per_kw": {
+              "type": "number",
+              "description": "Demand charge in cent/kW. Always 0 for interruptible supply.",
+              "const": 0
+            },
+            "arbeitspreis_cent_per_kwh": { "$ref": "#/$defs/arbeitspreis_ne7" }
+          }
+        },
+        "netzverlustentgelt_cent_per_kwh": { "$ref": "#/$defs/netzverlustentgelt_seasonal" }
+      }
+    },
+    "nettokomponente": {
+      "type": "object",
+      "required": ["leistungspreis_cent_per_kw", "arbeitspreis_cent_per_kwh"],
+      "additionalProperties": false,
+      "description": "Net component of NE1/NE2 grid usage fee.",
+      "properties": {
+        "leistungspreis_cent_per_kw": {
+          "type": "number",
+          "description": "Demand charge in cent/kW."
+        },
+        "arbeitspreis_cent_per_kwh": {
+          "type": "number",
+          "description": "Energy charge in cent/kWh."
+        }
+      }
+    },
+    "arbeitspreis": {
+      "description": "Energy charge in cent/kWh. Either a simple AP value or seasonal tariffs (SHT/SNT/WHT/WNT).",
+      "oneOf": [
+        {
+          "type": "object",
+          "required": ["AP"],
+          "additionalProperties": false,
+          "description": "Simple (non-seasonal) format, used from Novelle 2026 onwards.",
+          "properties": {
+            "AP": { "type": "number", "description": "Arbeitspreis in cent/kWh." }
+          }
+        },
+        {
+          "type": "object",
+          "required": ["SHT", "SNT", "WHT", "WNT"],
+          "additionalProperties": false,
+          "description": "Seasonal tariff format, used in Novelle 2015-2025.",
+          "properties": {
+            "SHT": { "type": "number", "description": "Sommer-Hochtarifzeit (summer peak, Apr-Sep) in cent/kWh." },
+            "SNT": { "type": "number", "description": "Sommer-Niedertarifzeit (summer off-peak, Apr-Sep) in cent/kWh." },
+            "WHT": { "type": "number", "description": "Winter-Hochtarifzeit (winter peak, Oct-Mar) in cent/kWh." },
+            "WNT": { "type": "number", "description": "Winter-Niedertarifzeit (winter off-peak, Oct-Mar) in cent/kWh." }
+          }
+        }
+      ]
+    },
+    "arbeitspreis_ne7": {
+      "description": "Energy charge for NE7 in cent/kWh. Includes AP and SNAP (Sommer-Nieder-Arbeitspreis = summer low tariff). Seasonal format uses SHT/SNT/WHT/WNT instead.",
+      "oneOf": [
+        {
+          "type": "object",
+          "required": ["AP", "SNAP"],
+          "additionalProperties": false,
+          "description": "Simple format with AP and reduced-rate SNAP.",
+          "properties": {
+            "AP": { "type": "number", "description": "Arbeitspreis in cent/kWh." },
+            "SNAP": { "type": "number", "description": "Sommer-Nieder-Arbeitspreis (summer low tariff) in cent/kWh." }
+          }
+        },
+        {
+          "type": "object",
+          "required": ["SHT", "SNT", "WHT", "WNT"],
+          "additionalProperties": false,
+          "description": "Seasonal tariff format.",
+          "properties": {
+            "SHT": { "type": "number", "description": "Sommer-Hochtarifzeit in cent/kWh." },
+            "SNT": { "type": "number", "description": "Sommer-Niedertarifzeit in cent/kWh." },
+            "WHT": { "type": "number", "description": "Winter-Hochtarifzeit in cent/kWh." },
+            "WNT": { "type": "number", "description": "Winter-Niedertarifzeit in cent/kWh." }
+          }
+        }
+      ]
+    },
+    "arbeitspreis_ne7_nullable": {
+      "description": "Energy charge for NE7 nicht gemessen. Values are null for Doppeltarif regions where doppeltarif fields are used instead.",
+      "oneOf": [
+        {
+          "type": "object",
+          "required": ["AP", "SNAP"],
+          "additionalProperties": false,
+          "properties": {
+            "AP": { "type": ["number", "null"] },
+            "SNAP": { "type": ["number", "null"] }
+          }
+        },
+        {
+          "type": "object",
+          "required": ["SHT", "SNT", "WHT", "WNT"],
+          "additionalProperties": false,
+          "properties": {
+            "SHT": { "type": ["number", "null"] },
+            "SNT": { "type": ["number", "null"] },
+            "WHT": { "type": ["number", "null"] },
+            "WNT": { "type": ["number", "null"] }
+          }
+        }
+      ]
+    },
+    "arbeitspreis_nullable": {
+      "description": "Energy charge in cent/kWh. Values may be null when data is not available.",
+      "oneOf": [
+        {
+          "type": "object",
+          "required": ["AP"],
+          "additionalProperties": false,
+          "properties": {
+            "AP": { "type": ["number", "null"] }
+          }
+        },
+        {
+          "type": "object",
+          "required": ["SHT", "SNT", "WHT", "WNT"],
+          "additionalProperties": false,
+          "properties": {
+            "SHT": { "type": ["number", "null"] },
+            "SNT": { "type": ["number", "null"] },
+            "WHT": { "type": ["number", "null"] },
+            "WNT": { "type": ["number", "null"] }
+          }
+        }
+      ]
+    },
+    "netzverlustentgelt_seasonal": {
+      "description": "Network loss fee in cent/kWh. Either simple AP or seasonal SHT/SNT/WHT/WNT.",
+      "oneOf": [
+        {
+          "type": "object",
+          "required": ["AP"],
+          "additionalProperties": false,
+          "properties": {
+            "AP": { "type": "number" }
+          }
+        },
+        {
+          "type": "object",
+          "required": ["SHT", "SNT", "WHT", "WNT"],
+          "additionalProperties": false,
+          "properties": {
+            "SHT": { "type": "number" },
+            "SNT": { "type": "number" },
+            "WHT": { "type": "number" },
+            "WNT": { "type": "number" }
+          }
+        }
+      ]
+    },
+    "netzverlustentgelt_seasonal_nullable": {
+      "description": "Network loss fee in cent/kWh. Values may be null when data is not available.",
+      "oneOf": [
+        {
+          "type": "object",
+          "required": ["AP"],
+          "additionalProperties": false,
+          "properties": {
+            "AP": { "type": ["number", "null"] }
+          }
+        },
+        {
+          "type": "object",
+          "required": ["SHT", "SNT", "WHT", "WNT"],
+          "additionalProperties": false,
+          "properties": {
+            "SHT": { "type": ["number", "null"] },
+            "SNT": { "type": ["number", "null"] },
+            "WHT": { "type": ["number", "null"] },
+            "WNT": { "type": ["number", "null"] }
+          }
+        }
+      ]
+    }
+  }
+}

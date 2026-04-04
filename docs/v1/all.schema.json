@@ -1,0 +1,83 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://reinholddegenfellner.github.io/gridfee-store/v1/all.schema.json",
+  "title": "SNE-V All Amendments",
+  "description": "All Austrian grid fee amendments bundled with metadata.",
+  "type": "object",
+  "required": [
+    "description",
+    "source",
+    "tariff_periods",
+    "network_levels",
+    "fee_components",
+    "amendments"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "description": {
+      "type": "string"
+    },
+    "source": {
+      "type": "string"
+    },
+    "tariff_periods": {
+      "type": "object",
+      "description": "Seasonal tariff period definitions.",
+      "required": ["SHT", "SNT", "WHT", "WNT"],
+      "additionalProperties": false,
+      "properties": {
+        "SHT": { "type": "string" },
+        "SNT": { "type": "string" },
+        "WHT": { "type": "string" },
+        "WNT": { "type": "string" }
+      }
+    },
+    "network_levels": {
+      "type": "object",
+      "description": "Network level definitions.",
+      "required": [
+        "netzebene_1",
+        "netzebene_2",
+        "netzebene_3",
+        "netzebene_4",
+        "netzebene_5",
+        "netzebene_6",
+        "netzebene_7"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "netzebene_1": { "type": "string" },
+        "netzebene_2": { "type": "string" },
+        "netzebene_3": { "type": "string" },
+        "netzebene_4": { "type": "string" },
+        "netzebene_5": { "type": "string" },
+        "netzebene_6": { "type": "string" },
+        "netzebene_7": { "type": "string" }
+      }
+    },
+    "fee_components": {
+      "type": "object",
+      "description": "Fee component definitions.",
+      "required": [
+        "netznutzungsentgelt",
+        "netzverlustentgelt",
+        "nettokomponente",
+        "bruttokomponente"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "netznutzungsentgelt": { "type": "string" },
+        "netzverlustentgelt": { "type": "string" },
+        "nettokomponente": { "type": "string" },
+        "bruttokomponente": { "type": "string" }
+      }
+    },
+    "amendments": {
+      "type": "object",
+      "description": "Map of amendment ID (e.g. '2026', '2023_2') to amendment data.",
+      "additionalProperties": {
+        "$ref": "schema.json"
+      }
+    }
+  }
+}

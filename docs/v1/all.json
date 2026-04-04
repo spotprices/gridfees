@@ -2,10 +2,10 @@
   "description": "Austrian grid fees (Systemnutzungsentgelte) according to SNE-V (Systemnutzungsentgelte-Verordnung). Contains all amendments (Novellen) from 2015 to 2026.",
   "source": "E-Control Austria, SNE-V amendments published in the Austrian Federal Law Gazette (Bundesgesetzblatt)",
   "tariff_periods": {
-    "SHT": "Sommerhochtarif (Summer high tariff: Apr-Sep, 06:00-22:00)",
-    "SNT": "Sommerniedertarif (Summer low tariff: Apr-Sep, 22:00-06:00)",
-    "WHT": "Winterhochtarif (Winter high tariff: Oct-Mar, 06:00-22:00)",
-    "WNT": "Winterniedertarif (Winter low tariff: Oct-Mar, 22:00-06:00)"
+    "SHT": "Sommer-Hochtarifzeit (Summer peak: Apr-Sep)",
+    "SNT": "Sommer-Niedertarifzeit (Summer off-peak: Apr-Sep)",
+    "WHT": "Winter-Hochtarifzeit (Winter peak: Oct-Mar)",
+    "WNT": "Winter-Niedertarifzeit (Winter off-peak: Oct-Mar)"
   },
   "network_levels": {
     "netzebene_1": "Höchstspannungsebene (Extra-high voltage: 220/380 kV)",
@@ -93,73 +93,109 @@
           "region": "Burgenland",
           "netznutzungsentgelt": {
             "leistungspreis_cent_per_kw": 4284,
-            "arbeitspreis_cent_per_kwh": 0.84
+            "arbeitspreis_cent_per_kwh": {
+              "AP": 0.84
+            }
           },
-          "netzverlustentgelt_cent_per_kwh": 0
+          "netzverlustentgelt_cent_per_kwh": {
+            "AP": 0
+          }
         },
         {
           "region": "Kärnten",
           "netznutzungsentgelt": {
             "leistungspreis_cent_per_kw": 5484,
-            "arbeitspreis_cent_per_kwh": 0.9
+            "arbeitspreis_cent_per_kwh": {
+              "AP": 0.9
+            }
           },
-          "netzverlustentgelt_cent_per_kwh": 0.125
+          "netzverlustentgelt_cent_per_kwh": {
+            "AP": 0.125
+          }
         },
         {
           "region": "Niederösterreich",
           "netznutzungsentgelt": {
             "leistungspreis_cent_per_kw": 4848,
-            "arbeitspreis_cent_per_kwh": 0.76
+            "arbeitspreis_cent_per_kwh": {
+              "AP": 0.76
+            }
           },
-          "netzverlustentgelt_cent_per_kwh": 0.126
+          "netzverlustentgelt_cent_per_kwh": {
+            "AP": 0.126
+          }
         },
         {
           "region": "Oberösterreich",
           "netznutzungsentgelt": {
             "leistungspreis_cent_per_kw": 2412,
-            "arbeitspreis_cent_per_kwh": 0.46
+            "arbeitspreis_cent_per_kwh": {
+              "AP": 0.46
+            }
           },
-          "netzverlustentgelt_cent_per_kwh": 0.096
+          "netzverlustentgelt_cent_per_kwh": {
+            "AP": 0.096
+          }
         },
         {
           "region": "Salzburg",
           "netznutzungsentgelt": {
             "leistungspreis_cent_per_kw": 4332,
-            "arbeitspreis_cent_per_kwh": 0.62
+            "arbeitspreis_cent_per_kwh": {
+              "AP": 0.62
+            }
           },
-          "netzverlustentgelt_cent_per_kwh": 0.146
+          "netzverlustentgelt_cent_per_kwh": {
+            "AP": 0.146
+          }
         },
         {
           "region": "Steiermark",
           "netznutzungsentgelt": {
             "leistungspreis_cent_per_kw": 3564,
-            "arbeitspreis_cent_per_kwh": 0.65
+            "arbeitspreis_cent_per_kwh": {
+              "AP": 0.65
+            }
           },
-          "netzverlustentgelt_cent_per_kwh": 0.11
+          "netzverlustentgelt_cent_per_kwh": {
+            "AP": 0.11
+          }
         },
         {
           "region": "Tirol",
           "netznutzungsentgelt": {
             "leistungspreis_cent_per_kw": 4488,
-            "arbeitspreis_cent_per_kwh": 0.73
+            "arbeitspreis_cent_per_kwh": {
+              "AP": 0.73
+            }
           },
-          "netzverlustentgelt_cent_per_kwh": 0.06
+          "netzverlustentgelt_cent_per_kwh": {
+            "AP": 0.06
+          }
         },
         {
           "region": "Vorarlberg",
           "netznutzungsentgelt": {
             "leistungspreis_cent_per_kw": 2028,
-            "arbeitspreis_cent_per_kwh": 0.5
+            "arbeitspreis_cent_per_kwh": {
+              "AP": 0.5
+            }
           },
-          "netzverlustentgelt_cent_per_kwh": 0.063
+          "netzverlustentgelt_cent_per_kwh": {
+            "AP": 0.063
+          }
         },
         {
           "region": "Wien",
           "netznutzungsentgelt": {
             "leistungspreis_cent_per_kw": 3852,
-            "arbeitspreis_cent_per_kwh": 0.49
+            "arbeitspreis_cent_per_kwh": {
+              "AP": 0.49
+            }
           },
-          "netzverlustentgelt_cent_per_kwh": 0.109
+          "netzverlustentgelt_cent_per_kwh": {
+            "AP": 0.109
+          }
         }
       ],
       "netzebene_4": [
@@ -167,97 +203,145 @@
           "region": "Burgenland",
           "netznutzungsentgelt": {
             "leistungspreis_cent_per_kw": 7404,
-            "arbeitspreis_cent_per_kwh": 1.75
+            "arbeitspreis_cent_per_kwh": {
+              "AP": 1.75
+            }
           },
-          "netzverlustentgelt_cent_per_kwh": 0
+          "netzverlustentgelt_cent_per_kwh": {
+            "AP": 0
+          }
         },
         {
           "region": "Kärnten",
           "netznutzungsentgelt": {
             "leistungspreis_cent_per_kw": 6420,
-            "arbeitspreis_cent_per_kwh": 0.97
+            "arbeitspreis_cent_per_kwh": {
+              "AP": 0.97
+            }
           },
-          "netzverlustentgelt_cent_per_kwh": 0.14
+          "netzverlustentgelt_cent_per_kwh": {
+            "AP": 0.14
+          }
         },
         {
           "region": "Klagenfurt",
           "netznutzungsentgelt": {
             "leistungspreis_cent_per_kw": 4704,
-            "arbeitspreis_cent_per_kwh": 1.33
+            "arbeitspreis_cent_per_kwh": {
+              "AP": 1.33
+            }
           },
-          "netzverlustentgelt_cent_per_kwh": 0.17
+          "netzverlustentgelt_cent_per_kwh": {
+            "AP": 0.17
+          }
         },
         {
           "region": "Niederösterreich",
           "netznutzungsentgelt": {
             "leistungspreis_cent_per_kw": 5916,
-            "arbeitspreis_cent_per_kwh": 1.07
+            "arbeitspreis_cent_per_kwh": {
+              "AP": 1.07
+            }
           },
-          "netzverlustentgelt_cent_per_kwh": 0.148
+          "netzverlustentgelt_cent_per_kwh": {
+            "AP": 0.148
+          }
         },
         {
           "region": "Oberösterreich",
           "netznutzungsentgelt": {
             "leistungspreis_cent_per_kw": 3732,
-            "arbeitspreis_cent_per_kwh": 0.95
+            "arbeitspreis_cent_per_kwh": {
+              "AP": 0.95
+            }
           },
-          "netzverlustentgelt_cent_per_kwh": 0.118
+          "netzverlustentgelt_cent_per_kwh": {
+            "AP": 0.118
+          }
         },
         {
           "region": "Linz",
           "netznutzungsentgelt": {
             "leistungspreis_cent_per_kw": 4536,
-            "arbeitspreis_cent_per_kwh": 1.02
+            "arbeitspreis_cent_per_kwh": {
+              "AP": 1.02
+            }
           },
-          "netzverlustentgelt_cent_per_kwh": 0.066
+          "netzverlustentgelt_cent_per_kwh": {
+            "AP": 0.066
+          }
         },
         {
           "region": "Salzburg",
           "netznutzungsentgelt": {
             "leistungspreis_cent_per_kw": 4560,
-            "arbeitspreis_cent_per_kwh": 0.99
+            "arbeitspreis_cent_per_kwh": {
+              "AP": 0.99
+            }
           },
-          "netzverlustentgelt_cent_per_kwh": 0.159
+          "netzverlustentgelt_cent_per_kwh": {
+            "AP": 0.159
+          }
         },
         {
           "region": "Steiermark",
           "netznutzungsentgelt": {
             "leistungspreis_cent_per_kw": 4260,
-            "arbeitspreis_cent_per_kwh": 1.19
+            "arbeitspreis_cent_per_kwh": {
+              "AP": 1.19
+            }
           },
-          "netzverlustentgelt_cent_per_kwh": 0.116
+          "netzverlustentgelt_cent_per_kwh": {
+            "AP": 0.116
+          }
         },
         {
           "region": "Tirol",
           "netznutzungsentgelt": {
             "leistungspreis_cent_per_kw": 6036,
-            "arbeitspreis_cent_per_kwh": 1.07
+            "arbeitspreis_cent_per_kwh": {
+              "AP": 1.07
+            }
           },
-          "netzverlustentgelt_cent_per_kwh": 0.14
+          "netzverlustentgelt_cent_per_kwh": {
+            "AP": 0.14
+          }
         },
         {
           "region": "Innsbruck",
           "netznutzungsentgelt": {
             "leistungspreis_cent_per_kw": 4332,
-            "arbeitspreis_cent_per_kwh": 1.58
+            "arbeitspreis_cent_per_kwh": {
+              "AP": 1.58
+            }
           },
-          "netzverlustentgelt_cent_per_kwh": 0.07
+          "netzverlustentgelt_cent_per_kwh": {
+            "AP": 0.07
+          }
         },
         {
           "region": "Vorarlberg",
           "netznutzungsentgelt": {
             "leistungspreis_cent_per_kw": 2580,
-            "arbeitspreis_cent_per_kwh": 0.89
+            "arbeitspreis_cent_per_kwh": {
+              "AP": 0.89
+            }
           },
-          "netzverlustentgelt_cent_per_kwh": 0.085
+          "netzverlustentgelt_cent_per_kwh": {
+            "AP": 0.085
+          }
         },
         {
           "region": "Wien",
           "netznutzungsentgelt": {
             "leistungspreis_cent_per_kw": 4332,
-            "arbeitspreis_cent_per_kwh": 0.72
+            "arbeitspreis_cent_per_kwh": {
+              "AP": 0.72
+            }
           },
-          "netzverlustentgelt_cent_per_kwh": 0.143
+          "netzverlustentgelt_cent_per_kwh": {
+            "AP": 0.143
+          }
         }
       ],
       "netzebene_5": [
@@ -265,137 +349,205 @@
           "region": "Burgenland",
           "netznutzungsentgelt": {
             "leistungspreis_cent_per_kw": 10056,
-            "arbeitspreis_cent_per_kwh": 2.98
+            "arbeitspreis_cent_per_kwh": {
+              "AP": 2.98
+            }
           },
-          "netzverlustentgelt_cent_per_kwh": 0
+          "netzverlustentgelt_cent_per_kwh": {
+            "AP": 0
+          }
         },
         {
           "region": "Burgenland unterbrechbar",
           "netznutzungsentgelt": {
             "leistungspreis_cent_per_kw": 0,
-            "arbeitspreis_cent_per_kwh": 2.98
+            "arbeitspreis_cent_per_kwh": {
+              "AP": 2.98
+            }
           },
-          "netzverlustentgelt_cent_per_kwh": 0
+          "netzverlustentgelt_cent_per_kwh": {
+            "AP": 0
+          }
         },
         {
           "region": "Kärnten",
           "netznutzungsentgelt": {
             "leistungspreis_cent_per_kw": 7512,
-            "arbeitspreis_cent_per_kwh": 2.1
+            "arbeitspreis_cent_per_kwh": {
+              "AP": 2.1
+            }
           },
-          "netzverlustentgelt_cent_per_kwh": 0.166
+          "netzverlustentgelt_cent_per_kwh": {
+            "AP": 0.166
+          }
         },
         {
           "region": "Klagenfurt",
           "netznutzungsentgelt": {
             "leistungspreis_cent_per_kw": 7836,
-            "arbeitspreis_cent_per_kwh": 1.98
+            "arbeitspreis_cent_per_kwh": {
+              "AP": 1.98
+            }
           },
-          "netzverlustentgelt_cent_per_kwh": 0.284
+          "netzverlustentgelt_cent_per_kwh": {
+            "AP": 0.284
+          }
         },
         {
           "region": "Klagenfurt unterbrechbar",
           "netznutzungsentgelt": {
             "leistungspreis_cent_per_kw": 0,
-            "arbeitspreis_cent_per_kwh": 1.98
+            "arbeitspreis_cent_per_kwh": {
+              "AP": 1.98
+            }
           },
-          "netzverlustentgelt_cent_per_kwh": 0.284
+          "netzverlustentgelt_cent_per_kwh": {
+            "AP": 0.284
+          }
         },
         {
           "region": "Niederösterreich",
           "netznutzungsentgelt": {
             "leistungspreis_cent_per_kw": 7248,
-            "arbeitspreis_cent_per_kwh": 1.5
+            "arbeitspreis_cent_per_kwh": {
+              "AP": 1.5
+            }
           },
-          "netzverlustentgelt_cent_per_kwh": 0.206
+          "netzverlustentgelt_cent_per_kwh": {
+            "AP": 0.206
+          }
         },
         {
           "region": "Niederösterreich unterbrechbar",
           "netznutzungsentgelt": {
             "leistungspreis_cent_per_kw": 0,
-            "arbeitspreis_cent_per_kwh": 1.5
+            "arbeitspreis_cent_per_kwh": {
+              "AP": 1.5
+            }
           },
-          "netzverlustentgelt_cent_per_kwh": 0.206
+          "netzverlustentgelt_cent_per_kwh": {
+            "AP": 0.206
+          }
         },
         {
           "region": "Oberösterreich",
           "netznutzungsentgelt": {
             "leistungspreis_cent_per_kw": 5772,
-            "arbeitspreis_cent_per_kwh": 1.29
+            "arbeitspreis_cent_per_kwh": {
+              "AP": 1.29
+            }
           },
-          "netzverlustentgelt_cent_per_kwh": 0.197
+          "netzverlustentgelt_cent_per_kwh": {
+            "AP": 0.197
+          }
         },
         {
           "region": "Linz",
           "netznutzungsentgelt": {
             "leistungspreis_cent_per_kw": 6024,
-            "arbeitspreis_cent_per_kwh": 1.45
+            "arbeitspreis_cent_per_kwh": {
+              "AP": 1.45
+            }
           },
-          "netzverlustentgelt_cent_per_kwh": 0.126
+          "netzverlustentgelt_cent_per_kwh": {
+            "AP": 0.126
+          }
         },
         {
           "region": "Salzburg",
           "netznutzungsentgelt": {
             "leistungspreis_cent_per_kw": 6420,
-            "arbeitspreis_cent_per_kwh": 1.68
+            "arbeitspreis_cent_per_kwh": {
+              "AP": 1.68
+            }
           },
-          "netzverlustentgelt_cent_per_kwh": 0.198
+          "netzverlustentgelt_cent_per_kwh": {
+            "AP": 0.198
+          }
         },
         {
           "region": "Steiermark",
           "netznutzungsentgelt": {
             "leistungspreis_cent_per_kw": 5844,
-            "arbeitspreis_cent_per_kwh": 1.89
+            "arbeitspreis_cent_per_kwh": {
+              "AP": 1.89
+            }
           },
-          "netzverlustentgelt_cent_per_kwh": 0.118
+          "netzverlustentgelt_cent_per_kwh": {
+            "AP": 0.118
+          }
         },
         {
           "region": "Graz",
           "netznutzungsentgelt": {
             "leistungspreis_cent_per_kw": 3996,
-            "arbeitspreis_cent_per_kwh": 1.31
+            "arbeitspreis_cent_per_kwh": {
+              "AP": 1.31
+            }
           },
-          "netzverlustentgelt_cent_per_kwh": 0.226
+          "netzverlustentgelt_cent_per_kwh": {
+            "AP": 0.226
+          }
         },
         {
           "region": "Tirol",
           "netznutzungsentgelt": {
             "leistungspreis_cent_per_kw": 6648,
-            "arbeitspreis_cent_per_kwh": 1.73
+            "arbeitspreis_cent_per_kwh": {
+              "AP": 1.73
+            }
           },
-          "netzverlustentgelt_cent_per_kwh": 0.159
+          "netzverlustentgelt_cent_per_kwh": {
+            "AP": 0.159
+          }
         },
         {
           "region": "Innsbruck",
           "netznutzungsentgelt": {
             "leistungspreis_cent_per_kw": 4344,
-            "arbeitspreis_cent_per_kwh": 2.29
+            "arbeitspreis_cent_per_kwh": {
+              "AP": 2.29
+            }
           },
-          "netzverlustentgelt_cent_per_kwh": 0.112
+          "netzverlustentgelt_cent_per_kwh": {
+            "AP": 0.112
+          }
         },
         {
           "region": "Vorarlberg",
           "netznutzungsentgelt": {
             "leistungspreis_cent_per_kw": 3732,
-            "arbeitspreis_cent_per_kwh": 1.54
+            "arbeitspreis_cent_per_kwh": {
+              "AP": 1.54
+            }
           },
-          "netzverlustentgelt_cent_per_kwh": 0.137
+          "netzverlustentgelt_cent_per_kwh": {
+            "AP": 0.137
+          }
         },
         {
           "region": "Wien",
           "netznutzungsentgelt": {
             "leistungspreis_cent_per_kw": 5532,
-            "arbeitspreis_cent_per_kwh": 1.31
+            "arbeitspreis_cent_per_kwh": {
+              "AP": 1.31
+            }
           },
-          "netzverlustentgelt_cent_per_kwh": 0.175
+          "netzverlustentgelt_cent_per_kwh": {
+            "AP": 0.175
+          }
         },
         {
           "region": "Kleinwalsertal",
           "netznutzungsentgelt": {
             "leistungspreis_cent_per_kw": 8676,
-            "arbeitspreis_cent_per_kwh": 9.33
+            "arbeitspreis_cent_per_kwh": {
+              "AP": 9.33
+            }
           },
-          "netzverlustentgelt_cent_per_kwh": 0.15
+          "netzverlustentgelt_cent_per_kwh": {
+            "AP": 0.15
+          }
         }
       ],
       "netzebene_6": [
@@ -403,153 +555,229 @@
           "region": "Burgenland",
           "netznutzungsentgelt": {
             "leistungspreis_cent_per_kw": 8796,
-            "arbeitspreis_cent_per_kwh": 3.79
+            "arbeitspreis_cent_per_kwh": {
+              "AP": 3.79
+            }
           },
-          "netzverlustentgelt_cent_per_kwh": 0
+          "netzverlustentgelt_cent_per_kwh": {
+            "AP": 0
+          }
         },
         {
           "region": "Burgenland unterbrechbar",
           "netznutzungsentgelt": {
             "leistungspreis_cent_per_kw": 0,
-            "arbeitspreis_cent_per_kwh": 3.79
+            "arbeitspreis_cent_per_kwh": {
+              "AP": 3.79
+            }
           },
-          "netzverlustentgelt_cent_per_kwh": 0
+          "netzverlustentgelt_cent_per_kwh": {
+            "AP": 0
+          }
         },
         {
           "region": "Kärnten",
           "netznutzungsentgelt": {
             "leistungspreis_cent_per_kw": 7548,
-            "arbeitspreis_cent_per_kwh": 2.33
+            "arbeitspreis_cent_per_kwh": {
+              "AP": 2.33
+            }
           },
-          "netzverlustentgelt_cent_per_kwh": 0.307
+          "netzverlustentgelt_cent_per_kwh": {
+            "AP": 0.307
+          }
         },
         {
           "region": "Klagenfurt",
           "netznutzungsentgelt": {
             "leistungspreis_cent_per_kw": 8460,
-            "arbeitspreis_cent_per_kwh": 3.14
+            "arbeitspreis_cent_per_kwh": {
+              "AP": 3.14
+            }
           },
-          "netzverlustentgelt_cent_per_kwh": 0.444
+          "netzverlustentgelt_cent_per_kwh": {
+            "AP": 0.444
+          }
         },
         {
           "region": "Klagenfurt unterbrechbar",
           "netznutzungsentgelt": {
             "leistungspreis_cent_per_kw": 0,
-            "arbeitspreis_cent_per_kwh": 3.14
+            "arbeitspreis_cent_per_kwh": {
+              "AP": 3.14
+            }
           },
-          "netzverlustentgelt_cent_per_kwh": 0.444
+          "netzverlustentgelt_cent_per_kwh": {
+            "AP": 0.444
+          }
         },
         {
           "region": "Niederösterreich",
           "netznutzungsentgelt": {
             "leistungspreis_cent_per_kw": 7428,
-            "arbeitspreis_cent_per_kwh": 2.56
+            "arbeitspreis_cent_per_kwh": {
+              "AP": 2.56
+            }
           },
-          "netzverlustentgelt_cent_per_kwh": 0.349
+          "netzverlustentgelt_cent_per_kwh": {
+            "AP": 0.349
+          }
         },
         {
           "region": "Niederösterreich unterbrechbar",
           "netznutzungsentgelt": {
             "leistungspreis_cent_per_kw": 0,
-            "arbeitspreis_cent_per_kwh": 2.56
+            "arbeitspreis_cent_per_kwh": {
+              "AP": 2.56
+            }
           },
-          "netzverlustentgelt_cent_per_kwh": 0.349
+          "netzverlustentgelt_cent_per_kwh": {
+            "AP": 0.349
+          }
         },
         {
           "region": "Oberösterreich",
           "netznutzungsentgelt": {
             "leistungspreis_cent_per_kw": 6588,
-            "arbeitspreis_cent_per_kwh": 2.37
+            "arbeitspreis_cent_per_kwh": {
+              "AP": 2.37
+            }
           },
-          "netzverlustentgelt_cent_per_kwh": 0.454
+          "netzverlustentgelt_cent_per_kwh": {
+            "AP": 0.454
+          }
         },
         {
           "region": "Linz",
           "netznutzungsentgelt": {
             "leistungspreis_cent_per_kw": 6396,
-            "arbeitspreis_cent_per_kwh": 2.74
+            "arbeitspreis_cent_per_kwh": {
+              "AP": 2.74
+            }
           },
-          "netzverlustentgelt_cent_per_kwh": 0.324
+          "netzverlustentgelt_cent_per_kwh": {
+            "AP": 0.324
+          }
         },
         {
           "region": "Salzburg",
           "netznutzungsentgelt": {
             "leistungspreis_cent_per_kw": 6660,
-            "arbeitspreis_cent_per_kwh": 2.86
+            "arbeitspreis_cent_per_kwh": {
+              "AP": 2.86
+            }
           },
-          "netzverlustentgelt_cent_per_kwh": 0.344
+          "netzverlustentgelt_cent_per_kwh": {
+            "AP": 0.344
+          }
         },
         {
           "region": "Steiermark",
           "netznutzungsentgelt": {
             "leistungspreis_cent_per_kw": 6456,
-            "arbeitspreis_cent_per_kwh": 2.77
+            "arbeitspreis_cent_per_kwh": {
+              "AP": 2.77
+            }
           },
-          "netzverlustentgelt_cent_per_kwh": 0.197
+          "netzverlustentgelt_cent_per_kwh": {
+            "AP": 0.197
+          }
         },
         {
           "region": "Steiermark unterbrechbar",
           "netznutzungsentgelt": {
             "leistungspreis_cent_per_kw": 0,
-            "arbeitspreis_cent_per_kwh": 2.77
+            "arbeitspreis_cent_per_kwh": {
+              "AP": 2.77
+            }
           },
-          "netzverlustentgelt_cent_per_kwh": 0.197
+          "netzverlustentgelt_cent_per_kwh": {
+            "AP": 0.197
+          }
         },
         {
           "region": "Graz",
           "netznutzungsentgelt": {
             "leistungspreis_cent_per_kw": 3864,
-            "arbeitspreis_cent_per_kwh": 1.9
+            "arbeitspreis_cent_per_kwh": {
+              "AP": 1.9
+            }
           },
-          "netzverlustentgelt_cent_per_kwh": 0.31
+          "netzverlustentgelt_cent_per_kwh": {
+            "AP": 0.31
+          }
         },
         {
           "region": "Tirol",
           "netznutzungsentgelt": {
             "leistungspreis_cent_per_kw": 7212,
-            "arbeitspreis_cent_per_kwh": 2.95
+            "arbeitspreis_cent_per_kwh": {
+              "AP": 2.95
+            }
           },
-          "netzverlustentgelt_cent_per_kwh": 0.292
+          "netzverlustentgelt_cent_per_kwh": {
+            "AP": 0.292
+          }
         },
         {
           "region": "Innsbruck",
           "netznutzungsentgelt": {
             "leistungspreis_cent_per_kw": 5424,
-            "arbeitspreis_cent_per_kwh": 2.9
+            "arbeitspreis_cent_per_kwh": {
+              "AP": 2.9
+            }
           },
-          "netzverlustentgelt_cent_per_kwh": 0.218
+          "netzverlustentgelt_cent_per_kwh": {
+            "AP": 0.218
+          }
         },
         {
           "region": "Vorarlberg",
           "netznutzungsentgelt": {
             "leistungspreis_cent_per_kw": 5844,
-            "arbeitspreis_cent_per_kwh": 2.42
+            "arbeitspreis_cent_per_kwh": {
+              "AP": 2.42
+            }
           },
-          "netzverlustentgelt_cent_per_kwh": 0.222
+          "netzverlustentgelt_cent_per_kwh": {
+            "AP": 0.222
+          }
         },
         {
           "region": "Wien",
           "netznutzungsentgelt": {
             "leistungspreis_cent_per_kw": 5952,
-            "arbeitspreis_cent_per_kwh": 1.93
+            "arbeitspreis_cent_per_kwh": {
+              "AP": 1.93
+            }
           },
-          "netzverlustentgelt_cent_per_kwh": 0.307
+          "netzverlustentgelt_cent_per_kwh": {
+            "AP": 0.307
+          }
         },
         {
           "region": "Kleinwalsertal",
           "netznutzungsentgelt": {
             "leistungspreis_cent_per_kw": 15372,
-            "arbeitspreis_cent_per_kwh": 9.61
+            "arbeitspreis_cent_per_kwh": {
+              "AP": 9.61
+            }
           },
-          "netzverlustentgelt_cent_per_kwh": 0.296
+          "netzverlustentgelt_cent_per_kwh": {
+            "AP": 0.296
+          }
         },
         {
           "region": "Kleinwalsertal unterbrechbar",
           "netznutzungsentgelt": {
             "leistungspreis_cent_per_kw": 0,
-            "arbeitspreis_cent_per_kwh": 7.86
+            "arbeitspreis_cent_per_kwh": {
+              "AP": 7.86
+            }
           },
-          "netzverlustentgelt_cent_per_kwh": 0.296
+          "netzverlustentgelt_cent_per_kwh": {
+            "AP": 0.296
+          }
         }
       ],
       "netzebene_7_gemessen": [
@@ -557,127 +785,183 @@
           "region": "Burgenland",
           "netznutzungsentgelt": {
             "leistungspreis_cent_per_kw": 7656,
-            "arbeitspreis_cent_per_kwh": 5.83,
-            "schwachlast_nachttarif_arbeitspreis_cent_per_kwh": 4.664
+            "arbeitspreis_cent_per_kwh": {
+              "AP": 5.83,
+              "SNAP": 4.664
+            }
           },
-          "netzverlustentgelt_cent_per_kwh": 0
+          "netzverlustentgelt_cent_per_kwh": {
+            "AP": 0
+          }
         },
         {
           "region": "Kärnten",
           "netznutzungsentgelt": {
             "leistungspreis_cent_per_kw": 11232,
-            "arbeitspreis_cent_per_kwh": 5.47,
-            "schwachlast_nachttarif_arbeitspreis_cent_per_kwh": 4.376
+            "arbeitspreis_cent_per_kwh": {
+              "AP": 5.47,
+              "SNAP": 4.376
+            }
           },
-          "netzverlustentgelt_cent_per_kwh": 0.368
+          "netzverlustentgelt_cent_per_kwh": {
+            "AP": 0.368
+          }
         },
         {
           "region": "Klagenfurt",
           "netznutzungsentgelt": {
             "leistungspreis_cent_per_kw": 9516,
-            "arbeitspreis_cent_per_kwh": 4.36,
-            "schwachlast_nachttarif_arbeitspreis_cent_per_kwh": 3.488
+            "arbeitspreis_cent_per_kwh": {
+              "AP": 4.36,
+              "SNAP": 3.488
+            }
           },
-          "netzverlustentgelt_cent_per_kwh": 0.578
+          "netzverlustentgelt_cent_per_kwh": {
+            "AP": 0.578
+          }
         },
         {
           "region": "Niederösterreich",
           "netznutzungsentgelt": {
             "leistungspreis_cent_per_kw": 5604,
-            "arbeitspreis_cent_per_kwh": 6.65,
-            "schwachlast_nachttarif_arbeitspreis_cent_per_kwh": 5.32
+            "arbeitspreis_cent_per_kwh": {
+              "AP": 6.65,
+              "SNAP": 5.32
+            }
           },
-          "netzverlustentgelt_cent_per_kwh": 0.384
+          "netzverlustentgelt_cent_per_kwh": {
+            "AP": 0.384
+          }
         },
         {
           "region": "Oberösterreich",
           "netznutzungsentgelt": {
             "leistungspreis_cent_per_kw": 5256,
-            "arbeitspreis_cent_per_kwh": 4.68,
-            "schwachlast_nachttarif_arbeitspreis_cent_per_kwh": 3.744
+            "arbeitspreis_cent_per_kwh": {
+              "AP": 4.68,
+              "SNAP": 3.744
+            }
           },
-          "netzverlustentgelt_cent_per_kwh": 0.528
+          "netzverlustentgelt_cent_per_kwh": {
+            "AP": 0.528
+          }
         },
         {
           "region": "Linz",
           "netznutzungsentgelt": {
             "leistungspreis_cent_per_kw": 6504,
-            "arbeitspreis_cent_per_kwh": 3.26,
-            "schwachlast_nachttarif_arbeitspreis_cent_per_kwh": 2.608
+            "arbeitspreis_cent_per_kwh": {
+              "AP": 3.26,
+              "SNAP": 2.608
+            }
           },
-          "netzverlustentgelt_cent_per_kwh": 0.487
+          "netzverlustentgelt_cent_per_kwh": {
+            "AP": 0.487
+          }
         },
         {
           "region": "Salzburg",
           "netznutzungsentgelt": {
             "leistungspreis_cent_per_kw": 7164,
-            "arbeitspreis_cent_per_kwh": 3.91,
-            "schwachlast_nachttarif_arbeitspreis_cent_per_kwh": 3.128
+            "arbeitspreis_cent_per_kwh": {
+              "AP": 3.91,
+              "SNAP": 3.128
+            }
           },
-          "netzverlustentgelt_cent_per_kwh": 0.357
+          "netzverlustentgelt_cent_per_kwh": {
+            "AP": 0.357
+          }
         },
         {
           "region": "Steiermark",
           "netznutzungsentgelt": {
             "leistungspreis_cent_per_kw": 6876,
-            "arbeitspreis_cent_per_kwh": 6.78,
-            "schwachlast_nachttarif_arbeitspreis_cent_per_kwh": 5.424
+            "arbeitspreis_cent_per_kwh": {
+              "AP": 6.78,
+              "SNAP": 5.424
+            }
           },
-          "netzverlustentgelt_cent_per_kwh": 0.336
+          "netzverlustentgelt_cent_per_kwh": {
+            "AP": 0.336
+          }
         },
         {
           "region": "Graz",
           "netznutzungsentgelt": {
             "leistungspreis_cent_per_kw": 4692,
-            "arbeitspreis_cent_per_kwh": 4.23,
-            "schwachlast_nachttarif_arbeitspreis_cent_per_kwh": 3.384
+            "arbeitspreis_cent_per_kwh": {
+              "AP": 4.23,
+              "SNAP": 3.384
+            }
           },
-          "netzverlustentgelt_cent_per_kwh": 0.658
+          "netzverlustentgelt_cent_per_kwh": {
+            "AP": 0.658
+          }
         },
         {
           "region": "Tirol",
           "netznutzungsentgelt": {
             "leistungspreis_cent_per_kw": 7092,
-            "arbeitspreis_cent_per_kwh": 3.66,
-            "schwachlast_nachttarif_arbeitspreis_cent_per_kwh": 2.928
+            "arbeitspreis_cent_per_kwh": {
+              "AP": 3.66,
+              "SNAP": 2.928
+            }
           },
-          "netzverlustentgelt_cent_per_kwh": 0.293
+          "netzverlustentgelt_cent_per_kwh": {
+            "AP": 0.293
+          }
         },
         {
           "region": "Innsbruck",
           "netznutzungsentgelt": {
             "leistungspreis_cent_per_kw": 8412,
-            "arbeitspreis_cent_per_kwh": 5.72,
-            "schwachlast_nachttarif_arbeitspreis_cent_per_kwh": 4.576
+            "arbeitspreis_cent_per_kwh": {
+              "AP": 5.72,
+              "SNAP": 4.576
+            }
           },
-          "netzverlustentgelt_cent_per_kwh": 0.453
+          "netzverlustentgelt_cent_per_kwh": {
+            "AP": 0.453
+          }
         },
         {
           "region": "Vorarlberg",
           "netznutzungsentgelt": {
             "leistungspreis_cent_per_kw": 6384,
-            "arbeitspreis_cent_per_kwh": 2.84,
-            "schwachlast_nachttarif_arbeitspreis_cent_per_kwh": 2.272
+            "arbeitspreis_cent_per_kwh": {
+              "AP": 2.84,
+              "SNAP": 2.272
+            }
           },
-          "netzverlustentgelt_cent_per_kwh": 0.393
+          "netzverlustentgelt_cent_per_kwh": {
+            "AP": 0.393
+          }
         },
         {
           "region": "Wien",
           "netznutzungsentgelt": {
             "leistungspreis_cent_per_kw": 8292,
-            "arbeitspreis_cent_per_kwh": 4.21,
-            "schwachlast_nachttarif_arbeitspreis_cent_per_kwh": 3.368
+            "arbeitspreis_cent_per_kwh": {
+              "AP": 4.21,
+              "SNAP": 3.368
+            }
           },
-          "netzverlustentgelt_cent_per_kwh": 0.7
+          "netzverlustentgelt_cent_per_kwh": {
+            "AP": 0.7
+          }
         },
         {
           "region": "Kleinwalsertal",
           "netznutzungsentgelt": {
             "leistungspreis_cent_per_kw": 18264,
-            "arbeitspreis_cent_per_kwh": 11.4,
-            "schwachlast_nachttarif_arbeitspreis_cent_per_kwh": 9.12
+            "arbeitspreis_cent_per_kwh": {
+              "AP": 11.4,
+              "SNAP": 9.12
+            }
           },
-          "netzverlustentgelt_cent_per_kwh": 0.401
+          "netzverlustentgelt_cent_per_kwh": {
+            "AP": 0.401
+          }
         }
       ],
       "netzebene_7_nicht_gemessen": [
@@ -685,171 +969,243 @@
           "region": "Burgenland",
           "netznutzungsentgelt": {
             "leistungspreis_cent_per_kw": 5400,
-            "arbeitspreis_cent_per_kwh": 8.46,
-            "schwachlast_nachttarif_arbeitspreis_cent_per_kwh": 6.768
+            "arbeitspreis_cent_per_kwh": {
+              "AP": 8.46,
+              "SNAP": 6.768
+            }
           },
-          "netzverlustentgelt_cent_per_kwh": 0
+          "netzverlustentgelt_cent_per_kwh": {
+            "AP": 0
+          }
         },
         {
           "region": "Kärnten",
           "netznutzungsentgelt": {
             "leistungspreis_cent_per_kw": 5400,
-            "arbeitspreis_cent_per_kwh": 9.67,
-            "schwachlast_nachttarif_arbeitspreis_cent_per_kwh": 7.736
+            "arbeitspreis_cent_per_kwh": {
+              "AP": 9.67,
+              "SNAP": 7.736
+            }
           },
-          "netzverlustentgelt_cent_per_kwh": 0.368
+          "netzverlustentgelt_cent_per_kwh": {
+            "AP": 0.368
+          }
         },
         {
           "region": "Klagenfurt",
           "netznutzungsentgelt": {
             "leistungspreis_cent_per_kw": 5400,
-            "arbeitspreis_cent_per_kwh": 6.9,
-            "schwachlast_nachttarif_arbeitspreis_cent_per_kwh": 5.52
+            "arbeitspreis_cent_per_kwh": {
+              "AP": 6.9,
+              "SNAP": 5.52
+            }
           },
-          "netzverlustentgelt_cent_per_kwh": 0.578
+          "netzverlustentgelt_cent_per_kwh": {
+            "AP": 0.578
+          }
         },
         {
           "region": "Niederösterreich",
           "netznutzungsentgelt": {
             "leistungspreis_cent_per_kw": 5400,
-            "arbeitspreis_cent_per_kwh": 8.79,
-            "schwachlast_nachttarif_arbeitspreis_cent_per_kwh": 7.032
+            "arbeitspreis_cent_per_kwh": {
+              "AP": 8.79,
+              "SNAP": 7.032
+            }
           },
-          "netzverlustentgelt_cent_per_kwh": 0.384
+          "netzverlustentgelt_cent_per_kwh": {
+            "AP": 0.384
+          }
         },
         {
           "region": "Oberösterreich",
           "netznutzungsentgelt": {
             "leistungspreis_cent_per_kw": 5400,
-            "arbeitspreis_cent_per_kwh": 6.29,
-            "schwachlast_nachttarif_arbeitspreis_cent_per_kwh": 5.032
+            "arbeitspreis_cent_per_kwh": {
+              "AP": 6.29,
+              "SNAP": 5.032
+            }
           },
-          "netzverlustentgelt_cent_per_kwh": 0.528
+          "netzverlustentgelt_cent_per_kwh": {
+            "AP": 0.528
+          }
         },
         {
           "region": "Linz",
           "netznutzungsentgelt": {
             "leistungspreis_cent_per_kw": 5400,
-            "arbeitspreis_cent_per_kwh": 5.57,
-            "schwachlast_nachttarif_arbeitspreis_cent_per_kwh": 4.456
+            "arbeitspreis_cent_per_kwh": {
+              "AP": 5.57,
+              "SNAP": 4.456
+            }
           },
-          "netzverlustentgelt_cent_per_kwh": 0.487
+          "netzverlustentgelt_cent_per_kwh": {
+            "AP": 0.487
+          }
         },
         {
           "region": "Salzburg",
           "netznutzungsentgelt": {
             "leistungspreis_cent_per_kw": 5400,
-            "arbeitspreis_cent_per_kwh": 6.59,
-            "schwachlast_nachttarif_arbeitspreis_cent_per_kwh": 5.272
+            "arbeitspreis_cent_per_kwh": {
+              "AP": 6.59,
+              "SNAP": 5.272
+            }
           },
-          "netzverlustentgelt_cent_per_kwh": 0.357
+          "netzverlustentgelt_cent_per_kwh": {
+            "AP": 0.357
+          }
         },
         {
           "region": "Steiermark",
           "netznutzungsentgelt": {
             "leistungspreis_cent_per_kw": 5400,
-            "arbeitspreis_cent_per_kwh": 8.82,
-            "schwachlast_nachttarif_arbeitspreis_cent_per_kwh": 7.056
+            "arbeitspreis_cent_per_kwh": {
+              "AP": 8.82,
+              "SNAP": 7.056
+            }
           },
-          "netzverlustentgelt_cent_per_kwh": 0.336
+          "netzverlustentgelt_cent_per_kwh": {
+            "AP": 0.336
+          }
         },
         {
           "region": "Steiermark - Doppetarif",
           "netznutzungsentgelt": {
             "leistungspreis_cent_per_kw": 5400,
-            "arbeitspreis_cent_per_kwh": null,
-            "schwachlast_nachttarif_arbeitspreis_cent_per_kwh": null,
+            "arbeitspreis_cent_per_kwh": {
+              "AP": null,
+              "SNAP": null
+            },
             "doppeltarif_tagarbeitspreis_cent_per_kwh": 9.25,
             "doppeltarif_nachtarbeitspreis_cent_per_kwh": 8.3
           },
-          "netzverlustentgelt_cent_per_kwh": 0.336
+          "netzverlustentgelt_cent_per_kwh": {
+            "AP": 0.336
+          }
         },
         {
           "region": "Graz",
           "netznutzungsentgelt": {
             "leistungspreis_cent_per_kw": 5400,
-            "arbeitspreis_cent_per_kwh": 5.17,
-            "schwachlast_nachttarif_arbeitspreis_cent_per_kwh": 4.136
+            "arbeitspreis_cent_per_kwh": {
+              "AP": 5.17,
+              "SNAP": 4.136
+            }
           },
-          "netzverlustentgelt_cent_per_kwh": 0.658
+          "netzverlustentgelt_cent_per_kwh": {
+            "AP": 0.658
+          }
         },
         {
           "region": "Graz - Doppetarif",
           "netznutzungsentgelt": {
             "leistungspreis_cent_per_kw": 5400,
-            "arbeitspreis_cent_per_kwh": null,
-            "schwachlast_nachttarif_arbeitspreis_cent_per_kwh": null,
+            "arbeitspreis_cent_per_kwh": {
+              "AP": null,
+              "SNAP": null
+            },
             "doppeltarif_tagarbeitspreis_cent_per_kwh": 5.25,
             "doppeltarif_nachtarbeitspreis_cent_per_kwh": 4.85
           },
-          "netzverlustentgelt_cent_per_kwh": 0.658
+          "netzverlustentgelt_cent_per_kwh": {
+            "AP": 0.658
+          }
         },
         {
           "region": "Tirol",
           "netznutzungsentgelt": {
             "leistungspreis_cent_per_kw": 5400,
-            "arbeitspreis_cent_per_kwh": 6.81,
-            "schwachlast_nachttarif_arbeitspreis_cent_per_kwh": 5.448
+            "arbeitspreis_cent_per_kwh": {
+              "AP": 6.81,
+              "SNAP": 5.448
+            }
           },
-          "netzverlustentgelt_cent_per_kwh": 0.293
+          "netzverlustentgelt_cent_per_kwh": {
+            "AP": 0.293
+          }
         },
         {
           "region": "Tirol - Doppetarif",
           "netznutzungsentgelt": {
             "leistungspreis_cent_per_kw": 5400,
-            "arbeitspreis_cent_per_kwh": null,
-            "schwachlast_nachttarif_arbeitspreis_cent_per_kwh": null,
+            "arbeitspreis_cent_per_kwh": {
+              "AP": null,
+              "SNAP": null
+            },
             "doppeltarif_tagarbeitspreis_cent_per_kwh": 7.25,
             "doppeltarif_nachtarbeitspreis_cent_per_kwh": 6.26
           },
-          "netzverlustentgelt_cent_per_kwh": 0.293
+          "netzverlustentgelt_cent_per_kwh": {
+            "AP": 0.293
+          }
         },
         {
           "region": "Innsbruck",
           "netznutzungsentgelt": {
             "leistungspreis_cent_per_kw": 5400,
-            "arbeitspreis_cent_per_kwh": 8.03,
-            "schwachlast_nachttarif_arbeitspreis_cent_per_kwh": 6.424
+            "arbeitspreis_cent_per_kwh": {
+              "AP": 8.03,
+              "SNAP": 6.424
+            }
           },
-          "netzverlustentgelt_cent_per_kwh": 0.453
+          "netzverlustentgelt_cent_per_kwh": {
+            "AP": 0.453
+          }
         },
         {
           "region": "Vorarlberg",
           "netznutzungsentgelt": {
             "leistungspreis_cent_per_kw": 5400,
-            "arbeitspreis_cent_per_kwh": 4.96,
-            "schwachlast_nachttarif_arbeitspreis_cent_per_kwh": 3.968
+            "arbeitspreis_cent_per_kwh": {
+              "AP": 4.96,
+              "SNAP": 3.968
+            }
           },
-          "netzverlustentgelt_cent_per_kwh": 0.393
+          "netzverlustentgelt_cent_per_kwh": {
+            "AP": 0.393
+          }
         },
         {
           "region": "Vorarlberg - Doppetarif",
           "netznutzungsentgelt": {
             "leistungspreis_cent_per_kw": 5400,
-            "arbeitspreis_cent_per_kwh": null,
-            "schwachlast_nachttarif_arbeitspreis_cent_per_kwh": null,
+            "arbeitspreis_cent_per_kwh": {
+              "AP": null,
+              "SNAP": null
+            },
             "doppeltarif_tagarbeitspreis_cent_per_kwh": 5.2,
             "doppeltarif_nachtarbeitspreis_cent_per_kwh": 4.6
           },
-          "netzverlustentgelt_cent_per_kwh": 0.393
+          "netzverlustentgelt_cent_per_kwh": {
+            "AP": 0.393
+          }
         },
         {
           "region": "Wien",
           "netznutzungsentgelt": {
             "leistungspreis_cent_per_kw": 5400,
-            "arbeitspreis_cent_per_kwh": 6.98,
-            "schwachlast_nachttarif_arbeitspreis_cent_per_kwh": 5.584
+            "arbeitspreis_cent_per_kwh": {
+              "AP": 6.98,
+              "SNAP": 5.584
+            }
           },
-          "netzverlustentgelt_cent_per_kwh": 0.7
+          "netzverlustentgelt_cent_per_kwh": {
+            "AP": 0.7
+          }
         },
         {
           "region": "Kleinwalsertal",
           "netznutzungsentgelt": {
             "leistungspreis_cent_per_kw": 5400,
-            "arbeitspreis_cent_per_kwh": 17.73,
-            "schwachlast_nachttarif_arbeitspreis_cent_per_kwh": 14.184
+            "arbeitspreis_cent_per_kwh": {
+              "AP": 17.73,
+              "SNAP": 14.184
+            }
           },
-          "netzverlustentgelt_cent_per_kwh": 0.401
+          "netzverlustentgelt_cent_per_kwh": {
+            "AP": 0.401
+          }
         }
       ],
       "netzebene_7_unterbrechbar": [
@@ -857,127 +1213,183 @@
           "region": "Burgenland",
           "netznutzungsentgelt": {
             "leistungspreis_cent_per_kw": 0,
-            "arbeitspreis_cent_per_kwh": 5.3,
-            "schwachlast_nachttarif_arbeitspreis_cent_per_kwh": 4.24
+            "arbeitspreis_cent_per_kwh": {
+              "AP": 5.3,
+              "SNAP": 4.24
+            }
           },
-          "netzverlustentgelt_cent_per_kwh": 0
+          "netzverlustentgelt_cent_per_kwh": {
+            "AP": 0
+          }
         },
         {
           "region": "Kärnten",
           "netznutzungsentgelt": {
             "leistungspreis_cent_per_kw": 0,
-            "arbeitspreis_cent_per_kwh": 5.47,
-            "schwachlast_nachttarif_arbeitspreis_cent_per_kwh": 4.376
+            "arbeitspreis_cent_per_kwh": {
+              "AP": 5.47,
+              "SNAP": 4.376
+            }
           },
-          "netzverlustentgelt_cent_per_kwh": 0.368
+          "netzverlustentgelt_cent_per_kwh": {
+            "AP": 0.368
+          }
         },
         {
           "region": "Klagenfurt",
           "netznutzungsentgelt": {
             "leistungspreis_cent_per_kw": 0,
-            "arbeitspreis_cent_per_kwh": 4.36,
-            "schwachlast_nachttarif_arbeitspreis_cent_per_kwh": 3.488
+            "arbeitspreis_cent_per_kwh": {
+              "AP": 4.36,
+              "SNAP": 3.488
+            }
           },
-          "netzverlustentgelt_cent_per_kwh": 0.578
+          "netzverlustentgelt_cent_per_kwh": {
+            "AP": 0.578
+          }
         },
         {
           "region": "Niederösterreich",
           "netznutzungsentgelt": {
             "leistungspreis_cent_per_kw": 0,
-            "arbeitspreis_cent_per_kwh": 6.65,
-            "schwachlast_nachttarif_arbeitspreis_cent_per_kwh": 5.32
+            "arbeitspreis_cent_per_kwh": {
+              "AP": 6.65,
+              "SNAP": 5.32
+            }
           },
-          "netzverlustentgelt_cent_per_kwh": 0.384
+          "netzverlustentgelt_cent_per_kwh": {
+            "AP": 0.384
+          }
         },
         {
           "region": "Oberösterreich",
           "netznutzungsentgelt": {
             "leistungspreis_cent_per_kw": 0,
-            "arbeitspreis_cent_per_kwh": 4.09,
-            "schwachlast_nachttarif_arbeitspreis_cent_per_kwh": 3.272
+            "arbeitspreis_cent_per_kwh": {
+              "AP": 4.09,
+              "SNAP": 3.272
+            }
           },
-          "netzverlustentgelt_cent_per_kwh": 0.528
+          "netzverlustentgelt_cent_per_kwh": {
+            "AP": 0.528
+          }
         },
         {
           "region": "Linz",
           "netznutzungsentgelt": {
             "leistungspreis_cent_per_kw": 0,
-            "arbeitspreis_cent_per_kwh": 4.85,
-            "schwachlast_nachttarif_arbeitspreis_cent_per_kwh": 3.88
+            "arbeitspreis_cent_per_kwh": {
+              "AP": 4.85,
+              "SNAP": 3.88
+            }
           },
-          "netzverlustentgelt_cent_per_kwh": 0.487
+          "netzverlustentgelt_cent_per_kwh": {
+            "AP": 0.487
+          }
         },
         {
           "region": "Salzburg",
           "netznutzungsentgelt": {
             "leistungspreis_cent_per_kw": 0,
-            "arbeitspreis_cent_per_kwh": 3.91,
-            "schwachlast_nachttarif_arbeitspreis_cent_per_kwh": 3.128
+            "arbeitspreis_cent_per_kwh": {
+              "AP": 3.91,
+              "SNAP": 3.128
+            }
           },
-          "netzverlustentgelt_cent_per_kwh": 0.357
+          "netzverlustentgelt_cent_per_kwh": {
+            "AP": 0.357
+          }
         },
         {
           "region": "Steiermark",
           "netznutzungsentgelt": {
             "leistungspreis_cent_per_kw": 0,
-            "arbeitspreis_cent_per_kwh": 5.6,
-            "schwachlast_nachttarif_arbeitspreis_cent_per_kwh": 4.48
+            "arbeitspreis_cent_per_kwh": {
+              "AP": 5.6,
+              "SNAP": 4.48
+            }
           },
-          "netzverlustentgelt_cent_per_kwh": 0.336
+          "netzverlustentgelt_cent_per_kwh": {
+            "AP": 0.336
+          }
         },
         {
           "region": "Graz",
           "netznutzungsentgelt": {
             "leistungspreis_cent_per_kw": 0,
-            "arbeitspreis_cent_per_kwh": 3.16,
-            "schwachlast_nachttarif_arbeitspreis_cent_per_kwh": 2.528
+            "arbeitspreis_cent_per_kwh": {
+              "AP": 3.16,
+              "SNAP": 2.528
+            }
           },
-          "netzverlustentgelt_cent_per_kwh": 0.658
+          "netzverlustentgelt_cent_per_kwh": {
+            "AP": 0.658
+          }
         },
         {
           "region": "Tirol",
           "netznutzungsentgelt": {
             "leistungspreis_cent_per_kw": 0,
-            "arbeitspreis_cent_per_kwh": 5.5,
-            "schwachlast_nachttarif_arbeitspreis_cent_per_kwh": 4.4
+            "arbeitspreis_cent_per_kwh": {
+              "AP": 5.5,
+              "SNAP": 4.4
+            }
           },
-          "netzverlustentgelt_cent_per_kwh": 0.293
+          "netzverlustentgelt_cent_per_kwh": {
+            "AP": 0.293
+          }
         },
         {
           "region": "Innsbruck",
           "netznutzungsentgelt": {
             "leistungspreis_cent_per_kw": 0,
-            "arbeitspreis_cent_per_kwh": 4.61,
-            "schwachlast_nachttarif_arbeitspreis_cent_per_kwh": 3.688
+            "arbeitspreis_cent_per_kwh": {
+              "AP": 4.61,
+              "SNAP": 3.688
+            }
           },
-          "netzverlustentgelt_cent_per_kwh": 0.453
+          "netzverlustentgelt_cent_per_kwh": {
+            "AP": 0.453
+          }
         },
         {
           "region": "Vorarlberg",
           "netznutzungsentgelt": {
             "leistungspreis_cent_per_kw": 0,
-            "arbeitspreis_cent_per_kwh": 3.6,
-            "schwachlast_nachttarif_arbeitspreis_cent_per_kwh": 2.88
+            "arbeitspreis_cent_per_kwh": {
+              "AP": 3.6,
+              "SNAP": 2.88
+            }
           },
-          "netzverlustentgelt_cent_per_kwh": 0.393
+          "netzverlustentgelt_cent_per_kwh": {
+            "AP": 0.393
+          }
         },
         {
           "region": "Wien",
           "netznutzungsentgelt": {
             "leistungspreis_cent_per_kw": 0,
-            "arbeitspreis_cent_per_kwh": 4.21,
-            "schwachlast_nachttarif_arbeitspreis_cent_per_kwh": 3.368
+            "arbeitspreis_cent_per_kwh": {
+              "AP": 4.21,
+              "SNAP": 3.368
+            }
           },
-          "netzverlustentgelt_cent_per_kwh": 0.7
+          "netzverlustentgelt_cent_per_kwh": {
+            "AP": 0.7
+          }
         },
         {
           "region": "Kleinwalsertal",
           "netznutzungsentgelt": {
             "leistungspreis_cent_per_kw": 0,
-            "arbeitspreis_cent_per_kwh": 8.7,
-            "schwachlast_nachttarif_arbeitspreis_cent_per_kwh": 6.96
+            "arbeitspreis_cent_per_kwh": {
+              "AP": 8.7,
+              "SNAP": 6.96
+            }
           },
-          "netzverlustentgelt_cent_per_kwh": 0.401
+          "netzverlustentgelt_cent_per_kwh": {
+            "AP": 0.401
+          }
         }
       ]
     },

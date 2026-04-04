@@ -3,11 +3,12 @@
   "source": "E-Control Austria, SNE-V (Systemnutzungsentgelte-Verordnung)",
   "latest": "v1/latest.json",
   "all": "v1/all.json",
+  "periods": "v1/periods.json",
   "tariff_periods": {
-    "SHT": "Sommerhochtarif (Summer high tariff: Apr-Sep, 06:00-22:00)",
-    "SNT": "Sommerniedertarif (Summer low tariff: Apr-Sep, 22:00-06:00)",
-    "WHT": "Winterhochtarif (Winter high tariff: Oct-Mar, 06:00-22:00)",
-    "WNT": "Winterniedertarif (Winter low tariff: Oct-Mar, 22:00-06:00)"
+    "SHT": "Sommer-Hochtarifzeit (Summer peak: Apr-Sep)",
+    "SNT": "Sommer-Niedertarifzeit (Summer off-peak: Apr-Sep)",
+    "WHT": "Winter-Hochtarifzeit (Winter peak: Oct-Mar)",
+    "WNT": "Winter-Niedertarifzeit (Winter off-peak: Oct-Mar)"
   },
   "network_levels": {
     "netzebene_1": "Höchstspannungsebene (Extra-high voltage: 220/380 kV)",
